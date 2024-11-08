@@ -9,7 +9,7 @@ The primary goal of this project is to create a communication protocol / data fo
 * **Flexible** - Support for data transformations, compatibility and extensibility handling</li>
 * **Efficient** - Effective data compacting / compression support for plain binary and structured data</li>
 
-[More details about what is project trying to achieve](https://xbup.exbin.org/about?p=motivation)
+[More details about what is project trying to achieve](Motivation)
 
 ## Protocol Design
 
@@ -19,7 +19,7 @@ Protocol design should cover following areas:
 * **Data types** - Declaration of data types and build-in types
 * **Data transformations** - Support for data transformations, like compression, encryption and so on
 
-[More details about protocol&#039;s design](https://xbup.exbin.org/doc/?p=protocol)
+[More details about protocol&#039;s design](Protocol)
 
 ## Prototype Implementation
 
@@ -31,7 +31,7 @@ Free and open source prototype implementation in Java is currently underway. It 
 * **Editor tool** - Basic tool for viewing and edition
 * **Sample applications and files** - Applications and files for demonstration purposes
 
-[More details about prototype implementation](https://xbup.exbin.org/doc/?p=implementation)
+[More details about prototype implementation](Implementation)
 
 ## More
 

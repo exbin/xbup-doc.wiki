@@ -10,7 +10,7 @@ Key features:
 * **Build-in and custom data types** - Support for data type definitions and catalog of types
 * **Transformation framework** - Automatic and manual data conversions and compatibility handling
 
-Secondary features includes some capabilities inspired by markup languages like SGML/XML and data representation languages like YAML, JSON [RFC4627] and similar binary formats like ASN.1, HDF5, efficient XML or Protocol Buffers.
+Secondary features includes some capabilities inspired by markup languages like SGML/XML and data representation languages like YAML, JSON [RFC8259](https://www.rfc-editor.org/info/rfc8259) and similar binary formats like ASN.1, HDF5, efficient XML or Protocol Buffers.
 
 * **Extensibility**
 * **Unconstrained values**
@@ -29,3 +29,5 @@ The primary goal of this project is to design a communication protocol / data fo
 * **Normative** - Providing reference form for data representation
 * **Flexible** - Support for data transformations, compatibility and extensibility handling
 * **Efficient** - Effective data compacting / compression support for plain binary and structured data
+
+[More about goals](Goals).  
