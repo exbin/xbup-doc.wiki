@@ -1,13 +1,17 @@
-# Welcome to the XBUP documentation wiki
+# XBUP Documentation Wiki
 
-The Extensible Binary Universal Protocol (XBUP) is prototype of general purpose multi-layer binary data protocol and file format with primary focus on abstraction and data transformation.
+The Extensible Binary Universal Protocol (XBUP) is a prototype of general purpose multi-layer binary data protocol and file format with primary focus on abstraction and data transformation.
+
+* Unified block-tree structure - Minimalist tree structure based on integer and binary blob only
+* Build-in and custom data types - Support for data type definitions and catalog of types
+* Transformation framework - Automatic and manual data conversions and compatibility handling
 
 This wiki is complementary to project's homepage at [xbup.exbin.org](https://xbup.exbin.org)
 
 Primary content is:
 
-* [[Specification overview|overview]]
-* [[Protocol Specification|protocol]]
-* [[Framework and Service|framework]]
-* [[Protocol Formats|format]]
-* [[Implementations|implementations]]
+* [About Project](About)
+* [Protocol Specification](protocol)
+* [Framework and Service](framework)
+* [Protocol Formats](format)
+* [Implementationss](implementations)
