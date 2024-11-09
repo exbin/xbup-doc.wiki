@@ -26,7 +26,7 @@ Some of the design principles:
 * [[Data Meaning]]
 * [[Progress]]
   * [[Order of Steps]] - Explanation of steps and order of their observance
-  * [[Number&#039;s Encoding]] - Used number&#039;s encoding types and their evolution
+  * [[Numbers Encoding]] - Used number&#039;s encoding types and their evolution
   * [[Data Stream Structure]] - Data stream structure and as a sequence of blocks
   * [[Introduction of the Types]] - Declaration of block and attribute types and way how to use them
   * [[Catalog of Specifications]] - Catalog architecture and how to use it
@@ -44,9 +44,9 @@ Some of the design principles:
   * [[Programming Language Integration]]
   * [[Stream Processing]]
 * [[Protocol's Formalization]]
-  * [[Basic Thesis of the Project]]
-  * [[Number's Encoding]]
-  * [[Stream Processing]]
+  * [Basic Thesis of the Project](Formalization Thesis)
+  * [Number's Encoding](Formalization Encoding)
+  * [Stream Processing](Formalization Stream)
 * [[Subprojects]]
   * [[ProgJazy]] - Programming language with XBUP based AST source code representation
   * [[XBUP-XML]] - Experimental binary variant of XML based on XBUP
