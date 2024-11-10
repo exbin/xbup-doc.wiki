@@ -9,7 +9,7 @@ Project is using bottom-up approach with layers building on top of each other ad
 Some of the design principles:
 
 * **Small steps** - Project should be build and evolve by adding small and independent functionality
-* **Universaility first** - Focus should be on support of wide range of use-cases and provide extensibility instead of fixed and compact structure
+* **Universality first** - Focus should be on support of wide range of use-cases and provide extensibility instead of fixed and compact structure
 * **Abstraction** - Data should be defined using abstraction instead of vague description only
 
 ## Content
@@ -44,12 +44,12 @@ Some of the design principles:
   * [[Programming Language Integration]]
   * [[Stream Processing]]
 * [[Protocol's Formalization]]
-  * [Basic Thesis of the Project](Formalization Thesis)
-  * [Number's Encoding](Formalization Encoding)
-  * [Stream Processing](Formalization Stream)
+  * [Basic Thesis of the Project](Formalization-Thesis)
+  * [Number's Encoding](Formalization-Encoding)
+  * [Stream Processing](Formalization-Stream)
 * [[Subprojects]]
-  * [[ProgJazy]] - Programming language with XBUP based AST source code representation
-  * [[XBUP-XML]] - Experimental binary variant of XML based on XBUP
-  * [[XBUP-ASN.1]] - Experimental binary XBUP based variant of ASN.1 protocol
-  * [[UniCoIniSch]] - Abstract initialization communication sequence for contacting alien object without any prior knowledge
-  * [[ExDaBa]]
+  * [ProgJazy](Subprojects-Progjazy) - Programming language with XBUP based AST source code representation
+  * [XBUP-XML](Subprojects-Xbup-Xml) - Experimental binary variant of XML based on XBUP
+  * [XBUP-ASN.1](Subprojects-Xbup-Asn1) - Experimental binary XBUP based variant of ASN.1 protocol
+  * [UniCoIniSch](Subprojects-Unicoinish) - Abstract initialization communication sequence for contacting alien object without any prior knowledge
+  * [ExDaBa](Subprojects-Exdaba)
