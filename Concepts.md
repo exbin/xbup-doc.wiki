@@ -14,42 +14,42 @@ Some of the design principles:
 
 ## Content
 
-* [[Development Steps]]
-* [[Numerical Encoding]]
-* [[Data Structure]]
-* [[Type System]]
-* [[Parsing]]
-* [[Serialization]]
-* [[Central Catalog]]
-* [[Transformations]]
-* [[Constraints]]
-* [[Data Meaning]]
-* [[Progress]]
-  * [[Order of Steps]] - Explanation of steps and order of their observance
-  * [[Numbers Encoding]] - Used number&#039;s encoding types and their evolution
-  * [[Data Stream Structure]] - Data stream structure and as a sequence of blocks
-  * [[Introduction of the Types]] - Declaration of block and attribute types and way how to use them
-  * [[Catalog of Specifications]] - Catalog architecture and how to use it
-  * [[Block Transformation]] - Techniques and specification for block transformation
-  * [[Object Abstraction]] - Using some parts of the object-programming paradigm
-  * [[Data Meaning]] - The data meaning declarations represented by single block
-* [[Issues]]
-  * [[Proposed Characteristics]]
-  * [[Protocol Levels]]
-  * [[Human Interfaces]]
-  * [[Relations Between the Blocks]]
-  * [[Random Access Acceleration]]
-  * [[Remote Procedures Calling]]
-  * [[Fragmentable Structure]]
-  * [[Programming Language Integration]]
-  * [[Stream Processing]]
-* [[Protocol's Formalization]]
+* [Development Steps](Concept-Development-Steps)
+* [Numerical Encoding](Concept-Numerical-Encoding)
+* [Data Structure](Concept-Data-Structure)
+* [Type System](Concept-Type-System)
+* [Parsing](Concept-Parsing)
+* [Serialization](Concept-Serialization)
+* [Central Catalog](Concept-Central-Catalog)
+* [Transformations](Concept-Transformations)
+* [Constraints](Concept-Constraints)
+* [Data Meaning](Concept-Data-Meaning)
+* [Progress](Concept-Progress)
+  * [Order of Steps](Progress-Order-of-Steps) - Explanation of steps and order of their observance
+  * [Numbers Encoding](Progress-Numbers-Encoding) - Used number&#039;s encoding types and their evolution
+  * [Data Stream Structure](Progress-Data-Stream-Structure) - Data stream structure and as a sequence of blocks
+  * [Introduction of the Types](Progress-Introduction-of-the-Types) - Declaration of block and attribute types and way how to use them
+  * [Catalog of Specifications](Progress-Catalog-of-Specifications) - Catalog architecture and how to use it
+  * [Block Transformation](Progress-Block-Transformation) - Techniques and specification for block transformation
+  * [Object Abstraction](Progress-Object-Abstraction) - Using some parts of the object-programming paradigm
+  * [Data Meaning](Progress-Data-Meaning) - The data meaning declarations represented by single block
+* [Issues](Concept-Issues)
+  * [Proposed Characteristics](Issue-Proposed-Characteristics)
+  * [Protocol Levels](Issue-Protocol-Levels)
+  * [Human Interfaces](Issue-Human-Interfaces)
+  * [Relations Between the Blocks](Issue-Relations-Between-the-Blocks)
+  * [Random Access Acceleration](Issue-Random-Access-Acceleration)
+  * [Remote Procedures Calling](Issue-Remote-Procedures-Calling)
+  * [Fragmentable Structure](Issue-Fragmentable-Structure)
+  * [Programming Language Integration](Issue-Programming-Language-Integration)
+  * [Stream Processing](Issue-Stream-Processing)
+* [Protocol's Formalization](Concept-Formalization)
   * [Basic Thesis of the Project](Formalization-Thesis)
   * [Number's Encoding](Formalization-Encoding)
   * [Stream Processing](Formalization-Stream)
-* [[Subprojects]]
-  * [ProgJazy](Subprojects-Progjazy) - Programming language with XBUP based AST source code representation
-  * [XBUP-XML](Subprojects-Xbup-Xml) - Experimental binary variant of XML based on XBUP
-  * [XBUP-ASN.1](Subprojects-Xbup-Asn1) - Experimental binary XBUP based variant of ASN.1 protocol
-  * [UniCoIniSch](Subprojects-Unicoinish) - Abstract initialization communication sequence for contacting alien object without any prior knowledge
-  * [ExDaBa](Subprojects-Exdaba)
+* [Subprojects](Concept-Subprojects)
+  * [ProgJazy](Subproject-Progjazy) - Programming language with XBUP based AST source code representation
+  * [XBUP-XML](Subproject-Xbup-Xml) - Experimental binary variant of XML based on XBUP
+  * [XBUP-ASN.1](Subproject-Xbup-Asn1) - Experimental binary XBUP based variant of ASN.1 protocol
+  * [UniCoIniSch](Subproject-Unicoinisch) - Abstract initialization communication sequence for contacting alien object without any prior knowledge
+  * [ExDaBa](Subproject-Exdaba)
