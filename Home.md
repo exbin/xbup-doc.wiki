@@ -15,3 +15,7 @@ Primary content is:
 * [Framework and Service](framework)
 * [Protocol Formats](format)
 * [Implementationss](implementations)
+
+Additional content is mostly obsolete:
+
+* [[Concepts]]

@@ -30,18 +30,17 @@
   * [[Editor]]
 
 * [[Concepts]]
-  * [[Development Steps]]
-  * [[Numerical Encoding]]
-  * [[Data Structure]]
-  * [[Type System]]
-  * [[Parsing]]
-  * [[Serialization]]
-  * [[Central Catalog]]
-  * [[Transformations]]
-  * [[Constraints]]
-  * [[Data Meaning]]
-  * [[Progress]]
-  * [[Issues]]
-  * [[Protocol's Formalization]]
-  * [[Subprojects]]
-
+  * [Development Steps](Concept-Development-Steps)
+  * [Numerical Encoding](Concept-Numerical-Encoding)
+  * [Data Structure](Concept-Data-Structure)
+  * [Type System](Concept-Type-System)
+  * [Parsing](Concept-Parsing)
+  * [Serialization](Concept-Serialization)
+  * [Central Catalog](Concept-Central-Catalog)
+  * [Transformations](Concept-Transformations)
+  * [Constraints](Concept-Constraints)
+  * [Data Meaning](Concept-Data-Meaning)
+  * [Progress](Concept-Progress)
+  * [Issues](Concept-Issues)
+  * [Protocol's Formalization](Concept-Formalization)
+  * [Subprojects](Concept-Subprojects)
