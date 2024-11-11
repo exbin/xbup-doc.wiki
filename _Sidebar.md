@@ -14,7 +14,7 @@
 
 ## Specification
 
-* [[Specification]]
+* [[Protocol Specification]]
   * [[Tree Structure]]
   * [[Block Types]]
   * [[Convertibility]]
