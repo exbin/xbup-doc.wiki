@@ -11,10 +11,8 @@ This wiki is complementary to project's homepage at [xbup.exbin.org](https://xbu
 Primary content is:
 
 * [About Project](About)
-* [Protocol Specification](protocol)
-* [Framework and Service](framework)
-* [Protocol Formats](format)
-* [Implementationss](implementations)
+* [[Protocol Specification]]
+* [[Prototype Implementation]]
 
 Additional content is mostly obsolete:
 

@@ -42,5 +42,6 @@
   * [Data Meaning](Concept-Data-Meaning)
   * [Progress](Concept-Progress)
   * [Issues](Concept-Issues)
+  * [Formats](Concept-Formats)
   * [Protocol's Formalization](Concept-Formalization)
   * [Subprojects](Concept-Subprojects)

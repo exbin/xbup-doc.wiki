@@ -1,8 +1,12 @@
-# Level 1: Remote Procedure Calling
+# Level 1: Convertibility
+
+TODO
+
+## Remote Procedure Calling
 
 Specification for Remote Procedure Calling (RPC) specify interface for service provider and application how to communicate and perform execution of specific procedures and functions using XBUP protocol.
 
-Protocol for remote procedure calls defines the way how to transmit parameters for remote procedure calls and how to return results. The goal is to provide a foundation for XBUP-based communication protocol built as an alternative to protocols like [HTTP](#Links), [XML-RPC]](#Links), [WSDL]](#Links) and more.
+Protocol for remote procedure calls defines the way how to transmit parameters for remote procedure calls and how to return results. The goal is to provide a foundation for XBUP-based communication protocol built as an alternative to protocols like [HTTP](#Links), [XML-RPC](#Links), [WSDL](#Links) and more.
 
 ## Remote Command Execution
 
