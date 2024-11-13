@@ -55,7 +55,7 @@ Some of the design principles:
   * [Physical Data Formats](Format-Physical-Data-Formats)
   * [Social Data Formats](Format-Social-Data-Formats)
 * [Protocol's Formalization](Concept-Formalization)
-  * [Basic Thesis of the Project](Formalization-Thesis)
+  * [Theory of Formalization](Formalization-Theory)
   * [Number's Encoding](Formalization-Encoding)
   * [Stream Processing](Formalization-Stream)
 * [Subprojects](Concept-Subprojects)
