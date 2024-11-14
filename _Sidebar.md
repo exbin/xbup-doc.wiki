@@ -28,6 +28,7 @@
   * [[Processing Service]]
   * [[Browser]]
   * [[Editor]]
+  * [[Manager]]
 
 * [[Concepts]]
   * [Development Steps](Concept-Development-Steps)
