@@ -156,15 +156,15 @@ On level 1 there is additional state for block type:
 
 This states are used in state transition graph below. Edges in this graph are transitions reflecting one passing token of specific type.
 
-<img src="images/concept/eventflow.png" class="mediacenter" title="Event flow / state transition graph" alt="Event flow / state transition graph" />
+![Event flow / state transition graph](images/concept/eventflow.png)
 
-Graph source file <a href="images/concept/eventflow.graphml" class="media mediafile mf_graphml">eventflow.graphml</a>
+Graph source file [eventflow.graphml](images/concept/eventflow.graphml)
 
 For level 1 there is extension of this graph for type event.
 
-<img src="images/concept/eventflow-level1.png" class="mediacenter" title="Level 1 event flow / state transition graph" alt="Level 1 event flow / state transition graph" />
+![Level 1 event flow / state transition graph](images/concept/eventflow-level1.png)
 
-Graph source file <a href="images/concept/eventflow-level1.graphml" class="media mediafile mf_graphml">eventflow-level1.graphml</a>
+Graph source file [eventflow-level1.graphml](images/concept/eventflow-level1.graphml)
 
 #### Event Interfaces
 

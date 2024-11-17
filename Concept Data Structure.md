@@ -4,10 +4,9 @@ Protocol data structure concept describes how to store data in binary stream. Te
 
 ## Declared Conditions
 
-Requiremens on the structure are derived from project&#039;s requirements with additional focus on compatibility and scalability of the implementation.
+Requirements on the structure are derived from project&#039;s requirements with additional focus on compatibility and scalability of the implementation.
 
 *Requirements:*
-
 
 * **Bit organization by clusters** - As with the encoding of the numbers, it is required that the individual elements should be addressable by n-tuples of bits.
 * **Realization of any large data sequences** - This requirement, similar to the requirement for encoding of indefinitely large numbers, is seeking to enforce to provide ability to code indefinitely large sequence of data blobs. These data can then have any meaning, but usually specified by metadata.
@@ -50,8 +49,8 @@ Meaning of other attributes is not defined here and should not affect basic bloc
 
 Node block must have at least one attribute. Data part is processed as sequence of sub blocks, where this sequence must fit exactly to available space.
 
-If node block have data part size set to infinity, sequence of sub blocks must be ended by **termination block**.
-If node block have data part size set to 0, there are no subblocks and block is called **leaf block**.
+If node block have data part size set to infinity, sequence of sub blocks must be ended by **termination block**.  
+If node block have data part size set to 0, there are no subblocks and block is called **leaf block**.  
 
 Examples (hexadecimal codes used):
 
@@ -165,7 +164,7 @@ In addition to blocks there should be at the beginning of the stream a sequence 
 ClusterSize = FEh
 ```
 
-This value is using unary encoding and allows to determine the ClusterSize value, but to match cluster, this value is interpretted as incremented by one, so that unary encoded value FEh = 7 means actually 8 bits long clustering (bytes). It must be introduced at the beginning of the file, since the encoding on of the following values depends on it.
+This value is using unary encoding and allows to determine the ClusterSize value, but to match cluster, this value is interpreted as incremented by one, so that unary encoded value FEh = 7 means actually 8 bits long clustering (bytes). It must be introduced at the beginning of the file, since the encoding on of the following values depends on it.
 
 For development purposes the header of the document includes several other data:
 

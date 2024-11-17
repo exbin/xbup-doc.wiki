@@ -24,4 +24,10 @@ TODO
 
 TODO Move to framework-service lib:
 
+Operating system independent framework for data processing and compatibility issues solving. Provides infrastructure for data streams processing as library or system service and support for various programming languages...
+
+Basic service is based on SOA principles and includes module's repository and catalog database.
+
+![Architecture Diagram](images/prototype/architecture1.png)
+
 The major part of the documentation will describe communication interface, which is used for communication using data transmitting via the XBUP. By default, network service is running on port 22594 and uses defined catalog interface.

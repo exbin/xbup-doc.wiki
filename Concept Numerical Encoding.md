@@ -423,28 +423,19 @@ Another considered type is encoding of real numbers in the fixed interval &lt;0,
 
 In addition to the above there were considered some additional encoding of some frequently used types.
 
-**UBNReal** - nonnegative real number - the base is interpreted as UBENatural/UBNatural<br/>
-
-**UBCReal** - integer number with development - mantissa is interpreted as UBNatural<br/>
-
-**UBComplex** - complex number - stored as two real numbers<br/>
-
-**UBKvat** - quaternion - four real numbers, but no practical use <br/>
-
-**UBFrag** - fractions<br/>
-
-**UBBits** - array of logical values - the number is interpreted as a field of 0/1, and it might make sense to define it if the format will be redundant. Thus it will be realized as data block.
+**UBNReal** - nonnegative real number - the base is interpreted as UBENatural/UBNatural  
+**UBCReal** - integer number with development - mantissa is interpreted as UBNatural  
+**UBComplex** - complex number - stored as two real numbers  
+**UBKvat** - quaternion - four real numbers, but no practical use  
+**UBFrag** - fractions  
+**UBBits** - array of logical values - the number is interpreted as a field of 0/1, and it might make sense to define it if the format will be redundant. Thus it will be realized as data block  
 
 Any additional encodings might be described in other parts of the documentation.
 
 ## Links
 
-**IEEE** - IEEE Standard for Binary Floating-Point Arithmetic (ANSI/IEEE Std 754-1985) <a href="http://en.wikipedia.org/wiki/IEEE754" class="urlextern" title="http://en.wikipedia.org/wiki/IEEE754"  rel="nofollow">http://en.wikipedia.org/wiki/IEEE754</a><br/>
-
-**Two&#039;s Complement Form** <a href="http://en.wikipedia.org/wiki/Two%27s_complement" class="urlextern" title="http://en.wikipedia.org/wiki/Two%27s_complement"  rel="nofollow">http://en.wikipedia.org/wiki/Two%27s_complement</a><br/>
-
-**Alpha Coding** - Alpha Unary Number Coding <a href="http://en.wikipedia.org/wiki/Unary_coding" class="urlextern" title="http://en.wikipedia.org/wiki/Unary_coding"  rel="nofollow">http://en.wikipedia.org/wiki/Unary_coding</a><br/>
-
-**Beta Coding** - Beta Binary Coding <a href="http://en.wikipedia.org/wiki/Binary_number" class="urlextern" title="http://en.wikipedia.org/wiki/Binary_number"  rel="nofollow">http://en.wikipedia.org/wiki/Binary_number</a><br/>
-
-**Gama Coding** - Elias Gamma Number Coding <a href="http://en.wikipedia.org/wiki/Elias_Gamma_coding" class="urlextern" title="http://en.wikipedia.org/wiki/Elias_Gamma_coding"  rel="nofollow">http://en.wikipedia.org/wiki/Elias_Gamma_coding</a><br/>
+**IEEE** - IEEE Standard for Binary Floating-Point Arithmetic (ANSI/IEEE Std 754-1985) <a href="http://en.wikipedia.org/wiki/IEEE754" class="urlextern" title="http://en.wikipedia.org/wiki/IEEE754"  rel="nofollow">http://en.wikipedia.org/wiki/IEEE754</a>  
+**Two&#039;s Complement Form** <a href="http://en.wikipedia.org/wiki/Two%27s_complement" class="urlextern" title="http://en.wikipedia.org/wiki/Two%27s_complement"  rel="nofollow">http://en.wikipedia.org/wiki/Two%27s_complement</a>  
+**Alpha Coding** - Alpha Unary Number Coding <a href="http://en.wikipedia.org/wiki/Unary_coding" class="urlextern" title="http://en.wikipedia.org/wiki/Unary_coding"  rel="nofollow">http://en.wikipedia.org/wiki/Unary_coding</a>  
+**Beta Coding** - Beta Binary Coding <a href="http://en.wikipedia.org/wiki/Binary_number" class="urlextern" title="http://en.wikipedia.org/wiki/Binary_number"  rel="nofollow">http://en.wikipedia.org/wiki/Binary_number</a>  
+**Gama Coding** - Elias Gamma Number Coding <a href="http://en.wikipedia.org/wiki/Elias_Gamma_coding" class="urlextern" title="http://en.wikipedia.org/wiki/Elias_Gamma_coding"  rel="nofollow">http://en.wikipedia.org/wiki/Elias_Gamma_coding</a>  
