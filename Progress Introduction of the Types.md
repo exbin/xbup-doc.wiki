@@ -14,8 +14,8 @@ In the first case, these blocks can be considered as different, because using a 
 ### Block Type
 
 In the following part there will be described a way how to recognize the meaning of data contained in the individual blocks. Few alternatives should be considered again:
-* Static structure of blocks - One option is to define the meaning while using the appropriate table and then to comply with the specific structure. This option, however, goes against the requirement of scalability, which should then be addressed on the level of the table itself. This table could not be described in the protocol because it would require some extension of the format which wouldn&#039;t been static itself.
-* Identification based on attributes - Another variant assumes that the meaning of the block will be defined using the block attributes. This would mean that it wouldn&#039;t be possible to define meaning for the data blocks. This approach preserve the implementation of extensibility and does not require any special blocks. This option is still considered as the most acceptable.
+* Static structure of blocks - One option is to define the meaning while using the appropriate table and then to comply with the specific structure. This option, however, goes against the requirement of scalability, which should then be addressed on the level of the table itself. This table could not be described in the protocol because it would require some extension of the format which wouldn't been static itself.
+* Identification based on attributes - Another variant assumes that the meaning of the block will be defined using the block attributes. This would mean that it wouldn't be possible to define meaning for the data blocks. This approach preserve the implementation of extensibility and does not require any special blocks. This option is still considered as the most acceptable.
 * The combined approach - It is also possible to combine both variants. This could lead to a reduction in spatial claims. There are also available other methods which should allow to reach a similar reduction. (see the compression and condensation)
 
 Perhaps the best way is to identify the type of data that represents the block using its attributes. Single types of blocks should be divided into groupsof by the importance.
@@ -37,7 +37,7 @@ If the block has less than two attributes, it is possible to select several vari
 
 Special case of single-attribute block can be used several ways:
 * Numeric block - The value of attribute is the UBNatural type and stores unspecified number. This would allow to encode a separate numeric value for the purposes of their representation outside attribute part and without the necessity of special type. On the other hand, this may lead to the situation where the meaning of this value will bear allw the necessary information. For this block should be defined, in which cases it can be used. Alternatively, you can extend the meaning to any single-attributed UBNumber type.
-* Group&#039;s Manipulator - This block could also provide some operations above groups (first attribute is the type index). An example could be the release of the group index, or shift of the index value, or UBInteger for shift in both directions. Most of these operations can be managed other ways and, moreover, are not used too often.
+* Group's Manipulator - This block could also provide some operations above groups (first attribute is the type index). An example could be the release of the group index, or shift of the index value, or UBInteger for shift in both directions. Most of these operations can be managed other ways and, moreover, are not used too often.
 * Short jump - Block could also be used as a jump to block of the given the index in the same area.
 
 ### Document Type
@@ -60,7 +60,7 @@ DWord(4xUBNatural) - ProtocolSignature = 58 42 00 XXh (“XB” + development ve
 
 Protocol version 0 is reserved for the protocol development stage. The development version then specify particular structure of the file and any incompatible changes in shall be reflected in a change to this value.
 
-If the file contains no other data, then it&#039;s called an empty file. Otherwise, the data is processed as a single block, and data after that block are called as extended area. This should allow the use of protocol for the specifications of XBUP bitstream of generally infinite length. One reason is that in some operating systems file name extension is not used to distinguish the type of file, but just the first characters of the content are usually accessed. The header can be interpreted as a 32-bit identification number and 16-bit version number. It is assumed that the final version will have different file headers.
+If the file contains no other data, then it's called an empty file. Otherwise, the data is processed as a single block, and data after that block are called as extended area. This should allow the use of protocol for the specifications of XBUP bitstream of generally infinite length. One reason is that in some operating systems file name extension is not used to distinguish the type of file, but just the first characters of the content are usually accessed. The header can be interpreted as a 32-bit identification number and 16-bit version number. It is assumed that the final version will have different file headers.
 
 ### The principle of Default Zero
 
@@ -81,7 +81,7 @@ The count of blocks in the group may be hypothetically infinite. However, it is 
 
 ### Relations Between Blocks
 
-Between the blocks in the tree there is defined the basic relation of a parent-child as the tree of definition&#039;s goes, which may not fully cover the needs of data representation. An important aspect here is for example, is a dynamic context, which allows to replace the various blocks between each other. Block relations to other individual data items (parameters) can be addressed in several ways:
+Between the blocks in the tree there is defined the basic relation of a parent-child as the tree of definition's goes, which may not fully cover the needs of data representation. An important aspect here is for example, is a dynamic context, which allows to replace the various blocks between each other. Block relations to other individual data items (parameters) can be addressed in several ways:
 * Static order - the block defined an static order of parametrized descendants (for example, in the definition).
 * Type recognition - Block has defined types of parametrized descendants and search its descendants for match.
 * Full referencing - Each parameter block is referred by using a relative path - see. link]].
@@ -90,7 +90,7 @@ Between the blocks in the tree there is defined the basic relation of a parent-c
 
 Since the protocol is designed as a dynamic, static variant requires existence of the dynamics on the definitions side, which is not viable. Variant using block type recognition would need to scan data and therefore possibly to cache, as it might be required to return to them. Full or direct referencing raises the demand for data capacity, but also contradicts the concept of a blob of data and require extence of links which are not necessary. Direct references could provide the necessary momentum for a reasonable price of single attribute per parameter.
 
-As the solution static option was chosen, which best suits the concept of a data block as a blob. For the need to create a list of blocks is, however, expanded on the possibility of using the attribute to determine the number of items of the same type in sequence of subblocks. Reordering can be implemented using links. It&#039;s possible to handle types of parameters using a number of ways, such as:
+As the solution static option was chosen, which best suits the concept of a data block as a blob. For the need to create a list of blocks is, however, expanded on the possibility of using the attribute to determine the number of items of the same type in sequence of subblocks. Reordering can be implemented using links. It's possible to handle types of parameters using a number of ways, such as:
 * The set of allowed types - One option is to define a complete set of allowed types. But This approach is not sufficiently dynamic.
 * Single type only - A second option is to define only one single type and other types should be handled through the transformation process. (preferred)
 
@@ -274,7 +274,7 @@ The definition of a type system are stored in the [catalog of types](Catalog of 
 
 The following chart shows the ER diagram of the type definition in the catalog of types, including the tree hierarchy of categories of the definitions:
 
-![Type definition&#039;s ER diagram](images/concept/diagram4.png)
+![Type definition's ER diagram](images/concept/diagram4.png)
 
 Diagram source file <a href="/old/dokuwiki/lib/exe/fetch.php?media=en:doc:devel:progress:images:diagram4.dia" class="media mediafile mf_dia" title="en:doc:devel:progress:images:diagram4.dia (2.5 KB)">diagram4.dia</a>
 
@@ -306,7 +306,7 @@ Basic blocks should therefore meet the definition of a type system and of the ca
 
 *Block: Basic (0) / DocumentDeclaration (1)*
 
-Declaration block determines the allowed range of groups. This block should be located at the beginning of each file, if the application didn&#039;t deal any special static meaning.
+Declaration block determines the allowed range of groups. This block should be located at the beginning of each file, if the application didn't deal any special static meaning.
 
 Definition:
 
@@ -327,10 +327,10 @@ Definition:
 
 Join GroupsLimit (UBNatural) - Maximum allowed value of group for those types of blocks  
 Join FormatSpecCatalogPath (UBPath) - Specification of format defined as path in catalog  
-Join Revision (UBNatural) - Specification&#039;s revision number  
+Join Revision (UBNatural) - Specification's revision number  
 List GroupDeclaration - Declaration of group  
 List FormatDefinition - Format definition  
-List Revision - Specification&#039;s revision  
+List Revision - Specification's revision  
 List GroupDeclaration defines a sequence of groups of format, while the FormatDefinition defines a sequence of operations Join / Consist. Together with the list of revisions it defines the specification of format.  
 
 #### Group Declaration
@@ -343,10 +343,10 @@ Definition:
 
 Join BlocksLimit (UBNatural) - Maximum allowed value for block for those types of blocks  
 Join GroupSpecCatalogPath (UBPath) - Specification of format defined as path in catalog  
-Join Revision (UBNatural) - Specification&#039;s revision number  
+Join Revision (UBNatural) - Specification's revision number  
 List BlockDeclaration - Declaration of block  
 List GroupDefinition - Group definition  
-List Revision - Specification&#039;s revision  
+List Revision - Specification's revision  
 List BlockDeclaration determines the sequence of blocks in the group, while the sequence of Join/Consist operations is defined by GroupDefinition. Along with the list of revisions it defines specification of the group.  
 
 #### Block Declaration
@@ -360,11 +360,11 @@ Definition:
 Join AttributesLimit (UBNatural) - Maximum allowed number of attributes for block (includes lists)  
 Join ParametersLimit (UBNatural) - Maximum allowed number of parameters (includes lists)  
 Join BlockSpecCatalogPath (UBPath) - Specification of format defined as path in catalog  
-Join Revision (UBNatural) - Specification&#039;s revision number  
+Join Revision (UBNatural) - Specification's revision number  
 List ListDeclaration  
 List BlockDeclaration  
 List BlockDefinition  
-List Revision - Specification&#039;s revision  
+List Revision - Specification's revision  
 List BlockDeclaration determines the sequence of blocks in the group, while the sequence of Join/Consist operations or alternatively ListJoin/ListConsist is defined by BlockDefinition. Along with the list of revisions it defines specification of the block.  
 
 #### Format Definition
@@ -491,13 +491,13 @@ TODO: Specification with alternative shape and with the reference to the catalog
 
 The following text describe the how to deal with the document specifications. This is mainly about the techniques of how to perform control checks and connect specifications into the  sequence.
 
-### Specification&#039;s Processing
+### Specification's Processing
 
 Defined specifications should be processed using appropriate method. Although it is possible to store the table for each block, it would be very inefficient. The outline of usable proposed method follows.
 
 #### Active Specification<
 
-Current specification maintains values of the indexes to the catalog for the currently processed element and keeps a list of the existing range of groups up to lower levels. In the case that we want to handle another block of the document, it&#039;s possible to travel up in the tree so far as is necessary and delete definition of groups using the table. After that going through the blocks the way to the desired node and process block specifications.
+Current specification maintains values of the indexes to the catalog for the currently processed element and keeps a list of the existing range of groups up to lower levels. In the case that we want to handle another block of the document, it's possible to travel up in the tree so far as is necessary and delete definition of groups using the table. After that going through the blocks the way to the desired node and process block specifications.
 
 #### Preprocessed Specifications
 

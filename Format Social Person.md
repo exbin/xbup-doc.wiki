@@ -4,6 +4,6 @@ Identity of the person is quite problematic, because the person does not exist i
 
 ## Person
 
-A person can be identified above all by name, date of birth and identification numbers of documents. For example, the passport number, driver&#039;s license, social security number or identity card. You can also specify other identifying information such as account number, or email.
+A person can be identified above all by name, date of birth and identification numbers of documents. For example, the passport number, driver's license, social security number or identity card. You can also specify other identifying information such as account number, or email.
 
 Catalog: **XBUP\_Protocol/Society/Person/**

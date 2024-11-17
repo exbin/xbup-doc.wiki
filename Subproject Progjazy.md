@@ -10,7 +10,7 @@ Project has following web page: [http://progjazy.xbup.org](http://progjazy.xbup.
 
 ## Motivation
 
-As a part of XBUP protocol, it&#039;s also necessary to declare programming and scripting language, which should allow to represent algorithms for data transformations. Currently used programming languages with textual syntax are not suitable for purposes of the protocol, especially because the depends on used spoken language.
+As a part of XBUP protocol, it's also necessary to declare programming and scripting language, which should allow to represent algorithms for data transformations. Currently used programming languages with textual syntax are not suitable for purposes of the protocol, especially because the depends on used spoken language.
 
 The aim of this project is to design the versatile language which can provide also environment for programming regular applications, in the first phase especially applications for text and graphical user interface, as well as using the commonly used paradigms, particularly object and procedural.
 

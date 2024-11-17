@@ -8,7 +8,7 @@ As an initial example, consider a simple file with only one element in the box a
 
 *Expected structure of the document*
 
-Specification&#039;s Block
+Specification's Block
 
 * Link to Catalog
 * Multiline Text
@@ -20,7 +20,7 @@ The following simplified version is used in a test version of xbteditor. It is m
 
 *Text file format variant used in xbteditor-0.0.2*
 
-Specification&#039;s Block
+Specification's Block
 
 * Used Encoding
   * Link to Extended Area

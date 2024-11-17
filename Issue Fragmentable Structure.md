@@ -27,7 +27,7 @@ SubBlockPartSize value equals to infinity means that the file is equivalent to d
 
 ### Advantages of the Solution
 
-Mentioned technology brings some advantages, especially it&#039;s more flexible way how to edit the file, to add to the other blocks on any depth level and change their size.
+Mentioned technology brings some advantages, especially it's more flexible way how to edit the file, to add to the other blocks on any depth level and change their size.
 
 * The potential increase or reduce of the block does not lead to the need to rebuild the entire file
 * More efficient organization reduces the number of necessary accesses to disk

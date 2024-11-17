@@ -185,7 +185,7 @@ void type(blockType)
 
 #### Parser Types
 
-Parsers vary mostly on how they store service data of the processed document and there are separated parsers for each protocol&#039;s level. This concept will describe 3 types of parsers:
+Parsers vary mostly on how they store service data of the processed document and there are separated parsers for each protocol's level. This concept will describe 3 types of parsers:
 
 * Object Model Parser - Converts raw binary data from or to structured data or objects
 * Token Parser - Converts raw binary data from or to sequence of tokens
@@ -225,7 +225,7 @@ Parser tools of this type are usually faster and easier to implement, however, m
 
 Command parser works on the basis of isolated orders to which returns relevant answers. (similar to the command line - command shell). Set of these commands allows both reading and handling of the document parts.
 
-Command parser is a combination of previous parsers. If it&#039;s necessary, it stores parts of document into the memory as a tree structure and saves them only if necessary. The advantage is, for example, that until the document is updated, it&#039;s not necessary to copy complete document into the memory, only relevant indexes up to a maximum allowed size are stored for the rapid transitions between documents. If the document is processed sequentially, behaves as a token parser, only in the case of jumping it creates auxiliary indexes, or in the case of modification object model is used. Parser construction allows to perform more sophisticated operations, such as modification of the file without reading the entire content (delayed write, copy-on-write).
+Command parser is a combination of previous parsers. If it's necessary, it stores parts of document into the memory as a tree structure and saves them only if necessary. The advantage is, for example, that until the document is updated, it's not necessary to copy complete document into the memory, only relevant indexes up to a maximum allowed size are stored for the rapid transitions between documents. If the document is processed sequentially, behaves as a token parser, only in the case of jumping it creates auxiliary indexes, or in the case of modification object model is used. Parser construction allows to perform more sophisticated operations, such as modification of the file without reading the entire content (delayed write, copy-on-write).
 
 Example methods for command parser:
 
@@ -240,6 +240,6 @@ Skip(Count)
 
 ## Links
 
-Parsing - <a href="http://en.wikipedia.org/wiki/Parsing" class="urlextern" title="http://en.wikipedia.org/wiki/Parsing"  rel="nofollow">http://en.wikipedia.org/wiki/Parsing</a>  
-XML Pull Parsing - <a href="http://www.xmlpull.org" class="urlextern" title="http://www.xmlpull.org"  rel="nofollow">http://www.xmlpull.org</a>  
-XML Document Object Model - <a href="http://www.w3.org/XML/DOM" class="urlextern" title="http://www.w3.org/XML/DOM"  rel="nofollow">http://www.w3.org/XML/DOM</a>  
+Parsing - <a href="http://en.wikipedia.org/wiki/Parsing" class="urlextern" title="http://en.wikipedia.org/wiki/Parsing" rel="nofollow">http://en.wikipedia.org/wiki/Parsing</a>  
+XML Pull Parsing - <a href="http://www.xmlpull.org" class="urlextern" title="http://www.xmlpull.org" rel="nofollow">http://www.xmlpull.org</a>  
+XML Document Object Model - <a href="http://www.w3.org/XML/DOM" class="urlextern" title="http://www.w3.org/XML/DOM" rel="nofollow">http://www.w3.org/XML/DOM</a>  

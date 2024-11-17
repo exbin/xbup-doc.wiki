@@ -16,7 +16,7 @@ One possible visualization is the printing a document in text format, using appr
 
 #### Text Input
 
-It&#039;s possible to provide a way how to create a new document from a text form.
+It's possible to provide a way how to create a new document from a text form.
 
 In this case, it is necessary to consider how wrong inputs will be processed and recognized syntax constructions connected to different specifications. The possible solutions are:
 

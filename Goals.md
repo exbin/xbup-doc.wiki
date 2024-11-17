@@ -19,7 +19,7 @@ Protocol design should cover following areas:
 * **Data types** - Declaration of data types and build-in types
 * **Data transformations** - Support for data transformations, like compression, encryption and so on
 
-[More details about protocol&#039;s design](Protocol)
+[More details about protocol's design](Protocol)
 
 ## Prototype Implementation
 

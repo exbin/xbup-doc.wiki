@@ -8,7 +8,7 @@ One of the direct use of text blocks is a format for storing subtitle data for a
 
 ### Basic Textual Subtitles
 
-The simplest variant is to declare text only and time range for how long to display it, or you can use a suitable algorithm for generating text display time. This doesn&#039;t include any support for text location or effects.
+The simplest variant is to declare text only and time range for how long to display it, or you can use a suitable algorithm for generating text display time. This doesn't include any support for text location or effects.
 
 Format for textual subtitles
 

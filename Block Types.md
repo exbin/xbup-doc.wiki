@@ -10,7 +10,7 @@ UBNatural - TypeGroup
 UBNatural - BlockType
 ```
 
-Blocks types are organized into **Groups**. Type group with value 0 is called **Basic Group** and it&#039;s meaning is build-in and defined in the protocol itself.
+Blocks types are organized into **Groups**. Type group with value 0 is called **Basic Group** and it's meaning is build-in and defined in the protocol itself.
 
 TypeGroup value specifies to which group each block belongs. BlockType value specifies particular block in the corresponding group where meaning of single groups and block types is defined in document using basic blocks.
 
@@ -26,7 +26,7 @@ This block is used for unknown block types or data padding.
 
 ### Declaration
 
-Declaration block determines the allowed range of groups. This block should be located at the beginning of each file, if the application didn&#039;t provide any static/special meaning, but it might be used anywhere inside document as well.
+Declaration block determines the allowed range of groups. This block should be located at the beginning of each file, if the application didn't provide any static/special meaning, but it might be used anywhere inside document as well.
 
 *Block: Basic (0) / Document Declaration (1)*
 
@@ -45,7 +45,7 @@ Format declaration allows you use either declaration from catalog or local forma
 *Block: Basic (0) / Format Declaration (2)*
 ```
 +CatalogFormatSpecPath catalogFormatSpecPath - Specification of format defined as path in catalog
-+Natural formatSpecRevision - Specification&#039;s revision number
++Natural formatSpecRevision - Specification's revision number
 FormatDefinition formatDefinition
 ```
 
@@ -77,7 +77,7 @@ Group declaration allows you use either declaration from catalog or local group 
 
 ```
 +CatalogGroupSpecPath catalogGroupSpecPath - Specification of format defined as path in catalog
-+Natural groupSpecRevision - Specification&#039;s revision number
++Natural groupSpecRevision - Specification's revision number
 GroupDefinition groupDefinition
 ```
 
@@ -108,7 +108,7 @@ Block declaration allows you use either declaration from catalog or local block 
 *Block: Basic (0) / Group Declaration (10)*
 ```
 +CatalogBlockSpecPath catalogBlockSpecPath - Specification of format defined as path in catalog
-+Natural blockSpecRevision - Specification&#039;s revision number
++Natural blockSpecRevision - Specification's revision number
 BlockDefinition blockDefinition
 ```
 
@@ -153,6 +153,6 @@ Block allows to define parameters count for particular specification definition.
 
 ## Type Context
 
-For each block, there is type context which provides mapping of particular block type (as defined above) to particular declaration/definition. Context is typically same for block and it&#039;s childer, except for **declaration** blok and it&#039;s **formatDeclaration** parameter, which affects context of **documentRoot** block and also incrementally affects group and block definitions which can use block types already defined in currently processed declaration.
+For each block, there is type context which provides mapping of particular block type (as defined above) to particular declaration/definition. Context is typically same for block and it's childer, except for **declaration** blok and it's **formatDeclaration** parameter, which affects context of **documentRoot** block and also incrementally affects group and block definitions which can use block types already defined in currently processed declaration.
 
 TODO

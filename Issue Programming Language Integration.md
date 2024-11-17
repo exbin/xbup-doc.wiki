@@ -1,6 +1,6 @@
 # Issue: Programming Language Integration
 
-This document is part of the eXtensible Binary Universal Protocol project documentation. Provides description of protocol&#039;s integration into the programming languages.
+This document is part of the eXtensible Binary Universal Protocol project documentation. Provides description of protocol's integration into the programming languages.
 
 ## Object Serialization
 
@@ -32,6 +32,6 @@ itemtype: (block, group, format)
 
 Serialization itself is provided by toStreamXB and fromStreamXB methods, which work with binary streams and with methods toEventXB and fromEventXB which work with the sequence of XBUP Protocol events.
 
-## Object&#039;s Transformations
+## Object's Transformations
 
 This section describes the relationship between the transformation of buildings and structures of the XBUP Protocol. Most likely the possibility of the conversion of one class to another should be reflected in the existence of an transformation module for equivalency. Own conversion classes in the program is them possible to consider as shortening of the entire process of remote transformations.

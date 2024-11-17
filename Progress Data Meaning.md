@@ -14,6 +14,6 @@ Transparent intensional logic is extended logic, which operates over five-dimens
 
 The list of resources, literature and relevant links:
 
-**RDF** - Resource Description Framework <a href="http://www.w3.org/RDF/" class="urlextern" title="http://www.w3.org/RDF/"  rel="nofollow">http://www.w3.org/RDF/</a>  
-**Ontologie** - <a href="http://en.wikipedia.org/wiki/Ontology_%28computer_science%29" class="urlextern" title="http://en.wikipedia.org/wiki/Ontology_%28computer_science%29"  rel="nofollow">http://en.wikipedia.org/wiki/Ontology_%28computer_science%29</a>  
-**SPARQL** - SPARQL Protocol and RDF Query Language <a href="http://en.wikipedia.org/wiki/SPARQL" class="urlextern" title="http://en.wikipedia.org/wiki/SPARQL"  rel="nofollow">http://en.wikipedia.org/wiki/SPARQL</a>  
+**RDF** - Resource Description Framework <a href="http://www.w3.org/RDF/" class="urlextern" title="http://www.w3.org/RDF/" rel="nofollow">http://www.w3.org/RDF/</a>  
+**Ontologie** - <a href="http://en.wikipedia.org/wiki/Ontology_%28computer_science%29" class="urlextern" title="http://en.wikipedia.org/wiki/Ontology_%28computer_science%29" rel="nofollow">http://en.wikipedia.org/wiki/Ontology_%28computer_science%29</a>  
+**SPARQL** - SPARQL Protocol and RDF Query Language <a href="http://en.wikipedia.org/wiki/SPARQL" class="urlextern" title="http://en.wikipedia.org/wiki/SPARQL" rel="nofollow">http://en.wikipedia.org/wiki/SPARQL</a>  

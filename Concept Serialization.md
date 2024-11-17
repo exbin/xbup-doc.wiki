@@ -4,7 +4,7 @@ Serialization is meant here as a method how to convert content of memory stored 
 
 ## Requirements
 
-Serialization has various requirements based on it&#039;s meaning and they are partly covered by the characteristics of the protocol itself.
+Serialization has various requirements based on it's meaning and they are partly covered by the characteristics of the protocol itself.
 
 Requirements:
 
@@ -44,6 +44,6 @@ itemtype: (block, group, format)
 
 Serialization itself is provided by toStreamXB and fromStreamXB methods, which work with binary streams and with methods toEventXB and fromEventXB which work with the sequence of XBUP Protocol events.
 
-## Object&#039;s Transformations
+## Object's Transformations
 
 This section describes the relationship between the transformation of buildings and structures of the XBUP Protocol. Most likely the possibility of the conversion of one class to another should be reflected in the existence of an transformation module for equivalency. Own conversion classes in the program is them possible to consider as shortening of the entire process of remote transformations.

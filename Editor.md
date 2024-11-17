@@ -4,7 +4,7 @@ Editor is tool for visualization and editation of files encoded using XBUP Proto
 
 Application is currently in early development state. It is intended as test application for document structure manipulation and to try out design principles of the protocol prototype implementation.
 
-## Application&#039;s Look
+## Application's Look
 
 Screenshot of XBEditor version 0.2.2:
 

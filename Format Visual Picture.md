@@ -191,7 +191,7 @@ The following blocks are not an essential part of the picture, therefore they ca
 The last three blocks are using the following standard keywords for text entry and fall into category of the information blocks about the origin of the document.
 
 Title - Short (one line) title or caption for image  
-Author - Name of image&#039;s creator  
+Author - Name of image's creator  
 Description - Description of image (possibly long)  
 Copyright - Copyright notice  
 Creation Time - Time of original image creation  
@@ -217,7 +217,7 @@ Blok: Standard Palette Bitmap
 
 * Links to related resources
 * Links to similar formats
-  * PNG Format <a href="http://www.libpng.org/pub/png/" class="urlextern" title="http://www.libpng.org/pub/png/"  rel="nofollow">http://www.libpng.org/pub/png/</a>
-  * JPEG Format <a href="http://www.jpeg.org/" class="urlextern" title="http://www.jpeg.org/"  rel="nofollow">http://www.jpeg.org/</a>
-  * TIFF Format <a href="http://partners.adobe.com/public/developer/tiff/index.html" class="urlextern" title="http://partners.adobe.com/public/developer/tiff/index.html"  rel="nofollow">http://partners.adobe.com/public/developer/tiff/index.html</a>
-  * BMP Format <a href="http://msdn.microsoft.com/library/default.asp?url=/library/en-us/gdi/bitmaps_99ir.asp?frame=true" class="urlextern" title="http://msdn.microsoft.com/library/default.asp?url=/library/en-us/gdi/bitmaps_99ir.asp?frame=true"  rel="nofollow">http://msdn.microsoft.com/library/default.asp?url=/library/en-us/gdi/bitmaps_99ir.asp?frame=true</a>
+  * PNG Format <a href="http://www.libpng.org/pub/png/" class="urlextern" title="http://www.libpng.org/pub/png/" rel="nofollow">http://www.libpng.org/pub/png/</a>
+  * JPEG Format <a href="http://www.jpeg.org/" class="urlextern" title="http://www.jpeg.org/" rel="nofollow">http://www.jpeg.org/</a>
+  * TIFF Format <a href="http://partners.adobe.com/public/developer/tiff/index.html" class="urlextern" title="http://partners.adobe.com/public/developer/tiff/index.html" rel="nofollow">http://partners.adobe.com/public/developer/tiff/index.html</a>
+  * BMP Format <a href="http://msdn.microsoft.com/library/default.asp?url=/library/en-us/gdi/bitmaps_99ir.asp?frame=true" class="urlextern" title="http://msdn.microsoft.com/library/default.asp?url=/library/en-us/gdi/bitmaps_99ir.asp?frame=true" rel="nofollow">http://msdn.microsoft.com/library/default.asp?url=/library/en-us/gdi/bitmaps_99ir.asp?frame=true</a>

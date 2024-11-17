@@ -26,7 +26,7 @@ Some of the design principles:
 * [Data Meaning](Concept-Data-Meaning)
 * [Progress](Concept-Progress)
   * [Order of Steps](Progress-Order-of-Steps) - Explanation of steps and order of their observance
-  * [Numbers Encoding](Progress-Numbers-Encoding) - Used number&#039;s encoding types and their evolution
+  * [Numbers Encoding](Progress-Numbers-Encoding) - Used number's encoding types and their evolution
   * [Data Stream Structure](Progress-Data-Stream-Structure) - Data stream structure and as a sequence of blocks
   * [Introduction of the Types](Progress-Introduction-of-the-Types) - Declaration of block and attribute types and way how to use them
   * [Catalog of Specifications](Progress-Catalog-of-Specifications) - Catalog architecture and how to use it

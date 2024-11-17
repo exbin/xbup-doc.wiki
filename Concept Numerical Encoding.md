@@ -1,8 +1,8 @@
 # Concept: Numerical Encoding
 
-This concept describes specific encoding used as a fundamental basis of the entire protocol design, allowing efficient representation of any integer number or any instance of accountable set. It&#039;s based on hybrid unary-binary encoding with some recursive applicability.
+This concept describes specific encoding used as a fundamental basis of the entire protocol design, allowing efficient representation of any integer number or any instance of accountable set. It's based on hybrid unary-binary encoding with some recursive applicability.
 
-This encodings should not be considered as the only way how to represent values in protocol. Although it is enforced in attributes sequence, it&#039;s still possible to store values in blobs using any proper encoding form for storage needs, including typical binary number encoding to fixed length with options to choose endianity or various types of encodings, like for example IEEE-754 for real numbers.
+This encodings should not be considered as the only way how to represent values in protocol. Although it is enforced in attributes sequence, it's still possible to store values in blobs using any proper encoding form for storage needs, including typical binary number encoding to fixed length with options to choose endianity or various types of encodings, like for example IEEE-754 for real numbers.
 
 ## Declared Requirements
 
@@ -13,7 +13,7 @@ Declared Requirements:
 * **Encoding numbers of any size (Universality)** - The basic requirement is to allow the expression of any finite number. Can not be considered only big enough margin, since the format would lose its universality
 * **Encoding into sequence of bits** - The data are coded into a potentially infinite sequence of bits. The sequence of two-state information mediators is selected because of its minimalism
 * **Compatibility with unary encoding** - Unary encoding is the most simple solution, and should be therefore considered
-* **Use binary encoding where possible (Efficiency)** - The aim is to get as close as possible to the binary representation of numbers, namely unary coding itself is very inefficient. Likewise, other encoding types, such as pure unary-binary encoding (gamma) or Fibonachi&#039;s coding, are effective from some perspectives, but there are some issues
+* **Use binary encoding where possible (Efficiency)** - The aim is to get as close as possible to the binary representation of numbers, namely unary coding itself is very inefficient. Likewise, other encoding types, such as pure unary-binary encoding (gamma) or Fibonachi's coding, are effective from some perspectives, but there are some issues
 * **Determinism (Efficiency)** - Although a unified expression of numbers is not a necessity, it is appropriate with regard to algorithms, to enforce the only one possible variant of the representation of the value. It is also necessary with regard to the above-mentioned efficiency of the encoding
 * **Processibility (Efficiency)** - This requirement seeks to improve data processing efficiency. For example to process this encoding, as few as possible CPU (for example binary shift) operations should needed
 * **Organization of data in bit clusters (Efficiency)** - This requirement is introduced because of the the organization of bits as the bytes in the processing on current computers. The numbers should be encrypted preferably with a length of exponent with the base of 2 instead of the sequence of bits into bit groups
@@ -234,7 +234,7 @@ To eliminate redundancy, method of adding invisible bit 1 before point is used. 
   }
 ```
 
-Encoding numbers using this formula is a bit more complicated. It requires the division by the number two, until the remaining part is 1, or multiplication until number&#039;s fraction is less or equal equal to 1/2. The resulting whole number is then placed in the base and count of the performed division or negation of the count of performed multiplication is then placed as mantissa.
+Encoding numbers using this formula is a bit more complicated. It requires the division by the number two, until the remaining part is 1, or multiplication until number's fraction is less or equal equal to 1/2. The resulting whole number is then placed in the base and count of the performed division or negation of the count of performed multiplication is then placed as mantissa.
 
 This encoding has some useful properties, for example, the mantissa rate determines whether there is a whole number, or number, which has nonzero fraction. Likewise, it is possible to determine the parity of the number from the parity of the base. So, if instead of the both numbers only one part is included, it can still provide some useful value. If, for example, only base is included, the mantissa is zero and odd numbers are encoded plus code for zero, which is not so useful as a second case when there is only mantissa so binary exponents with the exception of 1 replaced by value 0 are encoded.
 
@@ -434,8 +434,8 @@ Any additional encodings might be described in other parts of the documentation.
 
 ## Links
 
-**IEEE** - IEEE Standard for Binary Floating-Point Arithmetic (ANSI/IEEE Std 754-1985) <a href="http://en.wikipedia.org/wiki/IEEE754" class="urlextern" title="http://en.wikipedia.org/wiki/IEEE754"  rel="nofollow">http://en.wikipedia.org/wiki/IEEE754</a>  
-**Two&#039;s Complement Form** <a href="http://en.wikipedia.org/wiki/Two%27s_complement" class="urlextern" title="http://en.wikipedia.org/wiki/Two%27s_complement"  rel="nofollow">http://en.wikipedia.org/wiki/Two%27s_complement</a>  
-**Alpha Coding** - Alpha Unary Number Coding <a href="http://en.wikipedia.org/wiki/Unary_coding" class="urlextern" title="http://en.wikipedia.org/wiki/Unary_coding"  rel="nofollow">http://en.wikipedia.org/wiki/Unary_coding</a>  
-**Beta Coding** - Beta Binary Coding <a href="http://en.wikipedia.org/wiki/Binary_number" class="urlextern" title="http://en.wikipedia.org/wiki/Binary_number"  rel="nofollow">http://en.wikipedia.org/wiki/Binary_number</a>  
-**Gama Coding** - Elias Gamma Number Coding <a href="http://en.wikipedia.org/wiki/Elias_Gamma_coding" class="urlextern" title="http://en.wikipedia.org/wiki/Elias_Gamma_coding"  rel="nofollow">http://en.wikipedia.org/wiki/Elias_Gamma_coding</a>  
+**IEEE** - IEEE Standard for Binary Floating-Point Arithmetic (ANSI/IEEE Std 754-1985) <a href="http://en.wikipedia.org/wiki/IEEE754" class="urlextern" title="http://en.wikipedia.org/wiki/IEEE754" rel="nofollow">http://en.wikipedia.org/wiki/IEEE754</a>  
+**Two's Complement Form** <a href="http://en.wikipedia.org/wiki/Two%27s_complement" class="urlextern" title="http://en.wikipedia.org/wiki/Two%27s_complement" rel="nofollow">http://en.wikipedia.org/wiki/Two%27s_complement</a>  
+**Alpha Coding** - Alpha Unary Number Coding <a href="http://en.wikipedia.org/wiki/Unary_coding" class="urlextern" title="http://en.wikipedia.org/wiki/Unary_coding" rel="nofollow">http://en.wikipedia.org/wiki/Unary_coding</a>  
+**Beta Coding** - Beta Binary Coding <a href="http://en.wikipedia.org/wiki/Binary_number" class="urlextern" title="http://en.wikipedia.org/wiki/Binary_number" rel="nofollow">http://en.wikipedia.org/wiki/Binary_number</a>  
+**Gama Coding** - Elias Gamma Number Coding <a href="http://en.wikipedia.org/wiki/Elias_Gamma_coding" class="urlextern" title="http://en.wikipedia.org/wiki/Elias_Gamma_coding" rel="nofollow">http://en.wikipedia.org/wiki/Elias_Gamma_coding</a>  

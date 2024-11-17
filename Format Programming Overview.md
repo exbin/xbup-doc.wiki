@@ -1,6 +1,6 @@
 # Format: Overview of metadata formats
 
-Programming paradigms are techniques that allow you to define countable functions. There is a lot of computational paradigms, which are precisely defined and for lots of them it&#039;s proven, that they all are able to produce full set of enumerable functions.
+Programming paradigms are techniques that allow you to define countable functions. There is a lot of computational paradigms, which are precisely defined and for lots of them it's proven, that they all are able to produce full set of enumerable functions.
 
 ## Programming Paradigms
 

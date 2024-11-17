@@ -4,7 +4,7 @@ This document is part of the eXtensible Binary Universal Protocol project docume
 
 ## Object Abstraction
 
-While lower levels are mostly relational on it&#039;s data representation nature, it would be useful to have also capabilities of object-oriented programming paradigm such as data abstraction, encapsulation, messaging, modularity, polymorphism, and inheritance.
+While lower levels are mostly relational on it's data representation nature, it would be useful to have also capabilities of object-oriented programming paradigm such as data abstraction, encapsulation, messaging, modularity, polymorphism, and inheritance.
 
 As there are various nuances of object concept, only subset of object-oriented programming will be used for specification on this level.
 * Immutable classes only

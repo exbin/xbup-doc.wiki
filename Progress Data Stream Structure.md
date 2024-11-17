@@ -4,7 +4,7 @@ This document is part of the eXtensible Binary Universal Protocol project docume
 
 ## Data Stream Architecture
 
-In the case of specification of the structure of the data stream the proposal was even less direct than in the number&#039;s encoding. So far, the final solution has not been established and alternative solutions are still reconsidered. But the basis is still the same block-tree structure.
+In the case of specification of the structure of the data stream the proposal was even less direct than in the number's encoding. So far, the final solution has not been established and alternative solutions are still reconsidered. But the basis is still the same block-tree structure.
 
 ### Declared Conditions
 
@@ -70,7 +70,7 @@ The structure of the document encoded using XBUP is structured as follows:
     <table border="1" cellpadding="0" cellspacing="0" style="border-color: gray" width="100%" bgcolor="#FFCCCC"><tr><td style="border-color: gray; text-align:center; color: #808080;" width="100%">
       Subblock's Attribute Part
     </td></tr><tr><td width="100%" style="border-color: gray; text-align:center; color: #808080;">
-      Subblock's Data Part<br/>
+      Subblock's Data Part  
       ...
     </td></tr></table>
     ...
@@ -102,7 +102,7 @@ This attribute specifies the length of a sequence of bit clusters, which follows
 * **Store as UBNatural** - Another option is to express binary data as an UBNatural value, and the following bits consider to be zero. For such purposes, it is possible to apply directly block with single attribute.
 * **Sequence of chunks** - Data is represented as sequence of blobs where before each blob there is single UBNatural value representing length of the following chunk. Last chunk would have length zero.
 * **Bit flag** - First bit would represented information about whether there is end of data. Rest of the bits would be shifted.
-* **Zero terminated** - Blob would be terminated by zero byte. It&#039;s similar to terminated node block, but there would be necessary to specify how to represent zero bytes (collision with terminator).
+* **Zero terminated** - Blob would be terminated by zero byte. It's similar to terminated node block, but there would be necessary to specify how to represent zero bytes (collision with terminator).
 * **Double zero terminated** - Data blob would be terminated with the sequence of two zero bytes. Single zero byte followed by non-zero length value would represent sequence of zero bytes of the given length.
 
 Termination using zero cluster brings another the problem about how the bit sequences should express the sequence of zeros:
@@ -127,15 +127,15 @@ Special case of node block is a block with DataPartLength = 0, which means that 
 
 ### Correctness Argumentation
 
-Similar to number&#039;s encoding, also here should be considered arguments supporting the chosen realization of the tree structure.
+Similar to number's encoding, also here should be considered arguments supporting the chosen realization of the tree structure.
 * **Omission of the length of the block** - This principle is based on the constant for infinity, is necessary because there is not always known the size of subblocks ahead and in some cases it may be assumed that the sequence of subblocks should never end.
 * **The sequence of values** - Probably each block must begin with at least one UBNumber value, which must specify the length of the block.
 * **Order of parts** - Attribute part of the block should preceed data section, since the attributes can be, among other things, critical to whether the data of the block will not be processed.
-* **Order of attributes** - Perhaps the length of the attribute part must preceed the length of the data part. If not, it will not bring the order of the block parts. Also the length of the data part should be included among other attributes, as it is in essence an block&#039;s attribute.
+* **Order of attributes** - Perhaps the length of the attribute part must preceed the length of the data part. If not, it will not bring the order of the block parts. Also the length of the data part should be included among other attributes, as it is in essence an block's attribute.
 * **Length of attribute part** - Provide infinite sequence of attributes in attribute part does not make sense, since such attributes should be implemented as blocks.
 * **Document as single block** - Document is represented as a single root block and data, which is located behind this block are interpreted as a data block. This allows the realization of an infinite continuous data block without any necessary detection for identation and use XBUP protocol as a header for such stream (eg MPEG, MP3).
 
-### Protocol&#039;s Grammar
+### Protocol's Grammar
 
 Protocol has form of the language over the alphabet {0,1}, which is generally the type 0. However, it is possible to include guidance for the presence of various structures such as protocol grammar without the need to establish a direct relationship with the binary expression.
 

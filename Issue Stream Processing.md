@@ -75,11 +75,11 @@ In addition to the basic sequential processing there can be provided bunch vario
 
 Different types of the streams can be transformed between each other. For example, you can add the necessary capabilities to the stream for the price of expensive processing. Some transformations are straightforward and often in both directions as the transfer between the types of the transmitted items. It is also possible to to create some new transformation as a folding of the simpler transformation.
 
-### Level&#039;s Transformation
+### Level's Transformation
 
 The fundamental transformation that provides the ability of a transfer between the various levels of the XBUP protocol.
 
-Generally, the transfer to a lower level is straightforward, because it is possible to transfer dependent tokens of a higher level to lower the level directly. Transformation to a higher level requires testing of the valid order and ranges of the token&#039;s values, and therefore can be caused an exception by an invalid combination of these conditions.
+Generally, the transfer to a lower level is straightforward, because it is possible to transfer dependent tokens of a higher level to lower the level directly. Transformation to a higher level requires testing of the valid order and ranges of the token's values, and therefore can be caused an exception by an invalid combination of these conditions.
 
 ### Token Type Transformation
 
@@ -125,5 +125,5 @@ Like in the case of the transformation layer of the protocol, it is appropriate 
 
 The list of resources, literature and relevant links:
 
-**Point-to-Point** - A two points data link <a href="http://en.wikipedia.org/wiki/Point-to-point_(telecommunications)" class="urlextern" title="http://en.wikipedia.org/wiki/Point-to-point_(telecommunications)"  rel="nofollow">http://en.wikipedia.org/wiki/Point-to-point_(telecommunications)</a>  
-**Stream Processing** - Programmer&#039;s approach of the stream processing <a href="http://en.wikipedia.org/wiki/Stream_processing" class="urlextern" title="http://en.wikipedia.org/wiki/Stream_processing"  rel="nofollow">http://en.wikipedia.org/wiki/Stream_processing</a>  
+**Point-to-Point** - A two points data link <a href="http://en.wikipedia.org/wiki/Point-to-point_(telecommunications)" class="urlextern" title="http://en.wikipedia.org/wiki/Point-to-point_(telecommunications)" rel="nofollow">http://en.wikipedia.org/wiki/Point-to-point_(telecommunications)</a>  
+**Stream Processing** - Programmer's approach of the stream processing <a href="http://en.wikipedia.org/wiki/Stream_processing" class="urlextern" title="http://en.wikipedia.org/wiki/Stream_processing" rel="nofollow">http://en.wikipedia.org/wiki/Stream_processing</a>  

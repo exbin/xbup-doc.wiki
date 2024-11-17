@@ -4,13 +4,13 @@ This is an overview of specification of the eXtensible Binary Universal Protocol
 
 This should be usable for example to get idea how is the internal structure of protocol defined.
 
-This document is not final and it&#039;s also incomplete.
+This document is not final and it's also incomplete.
 
 For full specification, please see other parts of [protocol specification](Specification) in documentation.
 
 ## Tree Structure (Level 0)
 
-Lowest protocol&#039;s level defines basic tree structure using two primitive types.
+Lowest protocol's level defines basic tree structure using two primitive types.
 * Binary blob (sequence of bytes)
 * Natural non-negative integer number
 
@@ -97,7 +97,7 @@ UBNatural - TypeGroup
 UBNatural - BlockType
 ```
 
-Blocks types are organized into **Groups**. Type group with value 0 is called **Basic Group** and it&#039;s meaning is build-in and defined in the protocol itself.
+Blocks types are organized into **Groups**. Type group with value 0 is called **Basic Group** and it's meaning is build-in and defined in the protocol itself.
 
 TypeGroup value specifies to which group each block belongs. BlockType value specifies particular block in the corresponding group where meaning of single groups and block types is defined in document using basic blocks.
 
@@ -115,7 +115,7 @@ This block is used for unknown block types or data padding.
 
 *Block: Basic (0) / Document Declaration (1)*
 
-Declaration block determines the allowed range of groups. This block should be located at the beginning of each file, if the application didn&#039;t provide any static/special meaning, but it might be used anywhere inside document as well.
+Declaration block determines the allowed range of groups. This block should be located at the beginning of each file, if the application didn't provide any static/special meaning, but it might be used anywhere inside document as well.
 
 Definition:
 ```
@@ -134,7 +134,7 @@ Format declaration allows you use either declaration from catalog or local forma
 *Block: Basic (0) / Format Declaration (2)*
 ```
 +CatalogFormatSpecPath catalogFormatSpecPath - Specification of format defined as path in catalog
-+Natural formatSpecRevision - Specification&#039;s revision number
++Natural formatSpecRevision - Specification's revision number
 FormatDefinition formatDefinition
 ```
 
@@ -165,7 +165,7 @@ Group declaration allows you use either declaration from catalog or local group 
 *Block: Basic (0) / Group Declaration (6)*
 ```
 +CatalogGroupSpecPath catalogGroupSpecPath - Specification of format defined as path in catalog
-+Natural groupSpecRevision - Specification&#039;s revision number
++Natural groupSpecRevision - Specification's revision number
 GroupDefinition groupDefinition
 ```
 
@@ -192,7 +192,7 @@ Any[] groupParameters - Join or Consist group parameters
 *Block: Basic (0) / Group Declaration (10)*
 ```
 +CatalogBlockSpecPath catalogBlockSpecPath - Specification of format defined as path in catalog
-+Natural blockSpecRevision - Specification&#039;s revision number
++Natural blockSpecRevision - Specification's revision number
 BlockDefinition blockDefinition
 ```
 

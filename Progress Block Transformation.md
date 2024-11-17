@@ -9,7 +9,7 @@ Transformation represents the extension of the block types of the possibility of
 Individual blocks are regarded as a functions that additionally to its own type which return has also defined type of transformation and subblocks have also defined the default type.
 
 The fundamental transformation include the transfer to the ancestors (type inheritance):
-* Generalization / Specialization - For blocks which have fixed attribute or subblock compare to it&#039;s parent (for example UTF-String → String).
+* Generalization / Specialization - For blocks which have fixed attribute or subblock compare to it's parent (for example UTF-String → String).
 * Parametric types - It is also possible to use ancestor type (for example List of pictures → List).
 
 Another type is isomorphism / homomorphism (equivalence). Examples can be compression, encryption, links, or for example mathematical representation of the graph neigbour matrix, or a list of neighbors.
@@ -53,11 +53,11 @@ Since the transformations can be generally defined only for a subset of the poss
 Possible ways of block representation with limitations:
 * A separate block for each variant of restriction - One option is the declaration of the block with restriction defined as a separate declaration. This approach would allow easy variant processing, because both groups would of the declarations would be technically equal and it would thus be possible to link them in a uniform manner.
 * The inclusion of restrictions in the block type definition - The block is defined by several types of bonds, which could be extended to restrictive conditions. Also in this case there would be a single block type for each variant and limitations would be defined as additional definition issue, and thus it would be possible to transferr restrictions from the components on the composite block types.
-* Separated Declaration of Restrictions - Another option is to allow to define several variants according to established limits for every type. This approach has several advantages and disadvantages. Since the structure of the block is distinguished by the type of block, it wouldn&#039;t be easy to recognize in the document, which restrictive rules is the block suppose to comply with and it would have to process the declaration first.
+* Separated Declaration of Restrictions - Another option is to allow to define several variants according to established limits for every type. This approach has several advantages and disadvantages. Since the structure of the block is distinguished by the type of block, it wouldn't be easy to recognize in the document, which restrictive rules is the block suppose to comply with and it would have to process the declaration first.
 
 Thus far, the third option was chosen as solution, because the previous two options would have functioned poorly as an extension of the existing model and it would increase the number of block types while bearing the same information, differing only in certain limits. More suitable might be to define a single block type, including the name and description, and only declare additional sets of restrictions. It would also be appropriate in any way the possibility of applying restrictions on other block types.
 
-Restrictions may form a hierarchy (lattice) and can be combined. However, this will be left to deal with up to a higher protocol&#039;s level, including the definition of constraints. Limits are expressed using a single index, similar to the block type, and are likely to have the same set of extensions (such as name, description).
+Restrictions may form a hierarchy (lattice) and can be combined. However, this will be left to deal with up to a higher protocol's level, including the definition of constraints. Limits are expressed using a single index, similar to the block type, and are likely to have the same set of extensions (such as name, description).
 
 #### Definition of the Limitation Rules
 
@@ -81,11 +81,11 @@ For the needs of transformation it seems appropriate to allow the definition of 
 
 For now the first option was choosen, as it has the ability to to effectively define the functional requirements. In addition, it is possible to determine the input parameters such as n-tuple entity, without necessity to bind to particular type of block.
 
-Function is defined as an extension of the block&#039;s definition adding the list of function&#039;s results, parameterized by error condition. Result of this function can always be just of single type, but it also dependent on the error condition and can be also of compound kind. In addition, it can have limitations for both input and output sets.
+Function is defined as an extension of the block's definition adding the list of function's results, parameterized by error condition. Result of this function can always be just of single type, but it also dependent on the error condition and can be also of compound kind. In addition, it can have limitations for both input and output sets.
 
 ### Data Transformations
 
-A specific case is the support for the transformation blocks providing data manipulations. Such blocks allow to transform data block to another block using specific algorithm and there should be support for such manipulations on certain protocol&#039;s level providing transparent processing environment to work with such blocks. These transformations has not defined either type of input or output, which is interpreted for just single data block.
+A specific case is the support for the transformation blocks providing data manipulations. Such blocks allow to transform data block to another block using specific algorithm and there should be support for such manipulations on certain protocol's level providing transparent processing environment to work with such blocks. These transformations has not defined either type of input or output, which is interpreted for just single data block.
 
 Following basic block is available. It has following values:
 
@@ -96,7 +96,7 @@ DataSource pointer links to a data block which is a source of data for the trans
 
 #### Compression
 
-The aim of compression methods is to reduce the size of the data, usually by reducing the redundancy of data, or by using statistical methods… (there is some term I can&#039;t remember right now).
+The aim of compression methods is to reduce the size of the data, usually by reducing the redundancy of data, or by using statistical methods… (there is some term I can't remember right now).
 
 Note: There should be later an implementation of the algorithms in the PROGJAZY language.
 

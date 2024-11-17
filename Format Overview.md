@@ -1,8 +1,8 @@
-# Format&#039;s Overview
+# Format's Overview
 
 As part of the protocol there will be developed basic set of formats defined across a variety of data types. These formats should be included in the standard catalog node “XBUP Project”, which is managed along the basic protocol and is intended primarily for testing the principles of the protocol.
 
-## Format&#039;s Classification
+## Format's Classification
 
 Individual formats can be classified according to various criteria.
 

@@ -1,6 +1,6 @@
 # Formalization: Theory
 
-This document is part of the eXtensible Binary Universal Protocol project documentation. Provides description of the basic thesis of the protocol&#039;s formalization.
+This document is part of the eXtensible Binary Universal Protocol project documentation. Provides description of the basic thesis of the protocol's formalization.
 
 ## Basic Thesis
 

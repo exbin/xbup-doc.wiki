@@ -1,8 +1,8 @@
-# Concept: Number&#039;s Encoding
+# Concept: Number's Encoding
 
-This document is part of the eXtensible Binary Universal Protocol project documentation. Provides description of used number&#039;s encoding types and their evolution.
+This document is part of the eXtensible Binary Universal Protocol project documentation. Provides description of used number's encoding types and their evolution.
 
-## Number&#039;s Encoding
+## Number's Encoding
 
 Specific encoding of numbers is a fundamental basis of the entire protocol design, which makes it different from most of the current binary formats. It is a variant of gamma encoding, so far called a recursive unary-binary encoding. It is highly likely that this encoding has been previously described, and someone named it already.
 
@@ -19,7 +19,7 @@ Declared Requirements:
 * **Coding of any large numbers** - The basic requirement is to allow the expression of any large numbers. Can not be considered only big enough margin, since the format would lose its universality
 * **Coding into sequence of bits** - The data are coded into a potentially endless sequence of bits. The sequence of two-state information mediators is selected because of its minimalism. Storing data into sequences of values with different ranges seems not to be proper data encoding and the choice of more than two-state data unit seems not having any logical justification
 * **Compatibility with unary encoding** - Part of the Protocol should be originally a variant, providing a storage by using the sequence of bits 1, ending with 0 bit, therefore, equivalent of unary encoding alpha. I thought that the coding is so basic that it should be appropriate to allow the protocol to use it. Its negative characteristics, especially a linear relationship to the length of the value code is rather unpleasant. However, it seems appropriate to request on final coding, to include unary coding in some variant
-* **Efficiency** - The aim is to get as close as possible to the binary representation of numbers, namely unary coding itself is very inefficient. Likewise, other encoding types, such as pure unary-binary encoding (gamma) or Fibonachi&#039;s coding, are still insufficiently effective. Recursive unary-binary encoding seems to be the best option at the moment
+* **Efficiency** - The aim is to get as close as possible to the binary representation of numbers, namely unary coding itself is very inefficient. Likewise, other encoding types, such as pure unary-binary encoding (gamma) or Fibonachi's coding, are still insufficiently effective. Recursive unary-binary encoding seems to be the best option at the moment
 * **Determinism (Efficiency)** - Although a unifies expression of numbers is not a necessity, it is appropriate with regard to algorithms, to enforce the only oen possible variant of the representation of the value. It is also necessary with regard to the above-mentioned efficiency of the encoding. While this speaks against some of the benefits that have the redundant coding, but I decided to comply with this requirement
 * **Processibility (Efficiency)** - This requirement seeks to force the simplest data processing and converts several issues. It should be, for example, necessary to use the least count of instructions for encoding like minimum of binary shift while reading and writing numbers, or the requirement for compactness of numbers - their own value is made up of a continuous sequence of bits
 * **Organization of data in bit clusters (Efficiency)** - This requirement is introduced because of the the organization of bits as the bytes in the processing on current computers. The numbers should be encrypted preferably with a length of exponent with the base of 2 instead of the sequence of bits into bit groups. In the meantime, the organization using eight bits (octets) will be used, which is known bytes
@@ -131,7 +131,7 @@ Since the value corresponding to these configurations may be stored in the diffe
 
 The requirement for workability rather implies the use of non-redundant form of the encoding. Value of each type will then have a clear expression and if it gets off the value of restricted interval the entire file must be rebuild, which can lead to substantial overhead and requires additional techniques. Another disadvantage is more complex conversion of numbers.
 
-Large loss rates of the number&#039;s capacity, which is due to the usege of the unary representation of the length of main values, can be partly to reduced using the recursion.
+Large loss rates of the number's capacity, which is due to the usege of the unary representation of the length of main values, can be partly to reduced using the recursion.
 
 ### Recursive Encoding
 
@@ -283,7 +283,7 @@ What will be the interpretation of the same example:
 
 ### UBNumber Encoding Forms
 
-Unlike the definition of the number&#039;s encoding the encoding of other types of numbers is more or less automatic matter. Like in the previous case, also now we want to encode the whole, real, and other numbers. Additionally the condition that the ClusterSize&gt;= 0 was set, sequence of bits 0 must always reflect the true value of 0. More precise specifications and examples of conversion algorithms can be found in the protocol specification. The following encodings for different types of numbers are derived from UBNumber encoding.
+Unlike the definition of the number's encoding the encoding of other types of numbers is more or less automatic matter. Like in the previous case, also now we want to encode the whole, real, and other numbers. Additionally the condition that the ClusterSize&gt;= 0 was set, sequence of bits 0 must always reflect the true value of 0. More precise specifications and examples of conversion algorithms can be found in the protocol specification. The following encodings for different types of numbers are derived from UBNumber encoding.
 
 *Note: Conversion algorithms for recursive encoding variant without linear limitation will be fixed later.*
 
@@ -509,7 +509,7 @@ Finally, the third option was selected, since it appeared to be the best. Only t
   )
 ```
 
-Encoding numbers seem to be more technically difficult. It requires the division by the number two, until the remaining part is 1, or multiplication until number&#039;s fraction is less or equal equal to 1/2. The resulting whole number is then placed in the base and count of the performed division or negation of the count of performed multiplication is then placed as mantis. This operation should be optimized in the future as much as possible (could be added to as a processor integrated instruction, or two [:-)](images/smileys/icon_smile.gif)).
+Encoding numbers seem to be more technically difficult. It requires the division by the number two, until the remaining part is 1, or multiplication until number's fraction is less or equal equal to 1/2. The resulting whole number is then placed in the base and count of the performed division or negation of the count of performed multiplication is then placed as mantis. This operation should be optimized in the future as much as possible (could be added to as a processor integrated instruction, or two [:-)](images/smileys/icon_smile.gif)).
 
 The advantages of the selected form of encoding include, for example, the mantissa rate determines whether there is a whole number, or number, which has nonzero fraction. Likewise, it is possible to determine the parity of the number from the parity of the base. So, if instead of the both numbers only one part is included, it can still encode some useful value. If, for example, only base is included, the mantissa is zero and odd numbers are encoded plus code for zero, which is not so useful as a second case when there is only mantissa so binary exponents with the exception of 1 replaced by value 0 are encoded.
 
@@ -776,7 +776,7 @@ Any additional encodings might be described in other parts of the documentation.
 
 Lets try to summarize why it is the chosen encoding UBNumber the most appropriate (perhaps I will be possile to reformulate these arguments to some form of proof later).
 * It allows to encode any big final integer or real number
-* It&#039;s unambiguously decodable (deterministic, block-chunked, prefix)
+* It's unambiguously decodable (deterministic, block-chunked, prefix)
 * It can be align to bitové clusters of variable size
 * Efficiency is asymptotically approaching binary encoding
 * It is relatively well implementable (low conversion complexity)
@@ -794,21 +794,21 @@ Especially the following questions have not been sufficiently argumented so far:
 
 The list of resources, literature and relevant links:
 
-**Inverse Form** <a href="http://en.wikipedia.org/wiki/Ones%27_complement" class="urlextern" title="http://en.wikipedia.org/wiki/Ones%27_complement"  rel="nofollow">http://en.wikipedia.org/wiki/Ones%27_complement</a>  
-**Two&#039;s Complement Form** <a href="http://en.wikipedia.org/wiki/Two%27s_complement" class="urlextern" title="http://en.wikipedia.org/wiki/Two%27s_complement"  rel="nofollow">http://en.wikipedia.org/wiki/Two%27s_complement</a>  
-**<abbr title="Request for Comments">RFC</abbr>** - Request For Comment <a href="http://www.ietf.org/rfc.html" class="urlextern" title="http://www.ietf.org/rfc.html"  rel="nofollow">http://www.ietf.org/rfc.html</a>  
-**MIME** - Multipurpose Internet Mail Extensions <a href="http://en.wikipedia.org/wiki/MIME" class="urlextern" title="http://en.wikipedia.org/wiki/MIME"  rel="nofollow">http://en.wikipedia.org/wiki/MIME</a>  
-**UNICODE** - The character encoding system <a href="http://www.unicode.org" class="urlextern" title="http://www.unicode.org"  rel="nofollow">http://www.unicode.org</a>  
-**UCS** - <a href="http://www.unicode.org" class="urlextern" title="http://www.unicode.org"  rel="nofollow">http://www.unicode.org</a>  
-**UTF** - Unicode Transformation Format <a href="http://www.unicode.org" class="urlextern" title="http://www.unicode.org"  rel="nofollow">http://www.unicode.org</a>  
-**INTEL** - Intel Corporation (C) <a href="http://www.intel.com" class="urlextern" title="http://www.intel.com"  rel="nofollow">http://www.intel.com</a>  
-**IEEE** - Institute of Electrical and Electronics Engineers, Inc. <a href="http://www.ieee.com" class="urlextern" title="http://www.ieee.com"  rel="nofollow">http://www.ieee.com</a>  
-**IEEE** - IEEE Standard for Binary Floating-Point Arithmetic (ANSI/IEEE Std 754-1985) <a href="http://en.wikipedia.org/wiki/IEEE754" class="urlextern" title="http://en.wikipedia.org/wiki/IEEE754"  rel="nofollow">http://en.wikipedia.org/wiki/IEEE754</a>  
-**ISO** - International Standartization Organization <a href="http://www.iso.ch" class="urlextern" title="http://www.iso.ch"  rel="nofollow">http://www.iso.ch</a>  
-**ANSI** - American National Standartization Organization <a href="http://www.ansi.org" class="urlextern" title="http://www.ansi.org"  rel="nofollow">http://www.ansi.org</a>  
-**Alpha Coding** - Alpha Unary Number Coding <a href="http://en.wikipedia.org/wiki/Unary_coding" class="urlextern" title="http://en.wikipedia.org/wiki/Unary_coding"  rel="nofollow">http://en.wikipedia.org/wiki/Unary_coding</a>  
-**Beta Coding** - Beta Binary Coding <a href="http://en.wikipedia.org/wiki/Binary_number" class="urlextern" title="http://en.wikipedia.org/wiki/Binary_number"  rel="nofollow">http://en.wikipedia.org/wiki/Binary_number</a>  
-**Gama Coding** - Elias Gamma Number Coding <a href="http://en.wikipedia.org/wiki/Elias_Gamma_coding" class="urlextern" title="http://en.wikipedia.org/wiki/Elias_Gamma_coding"  rel="nofollow">http://en.wikipedia.org/wiki/Elias_Gamma_coding</a>  
-**Convergence** - Mathematical Convergence <a href="http://en.wikipedia.org/wiki/Convergence" class="urlextern" title="http://en.wikipedia.org/wiki/Convergence"  rel="nofollow">http://en.wikipedia.org/wiki/Convergence</a>  
-**Limes Superior** - Mathematical Limes Superior <a href="http://www.math.uni-sb.de/~ag-wittstock/lehre/WS00/analysis1/Vorlesung/node62.html" class="urlextern" title="http://www.math.uni-sb.de/~ag-wittstock/lehre/WS00/analysis1/Vorlesung/node62.html"  rel="nofollow">http://www.math.uni-sb.de/~ag-wittstock/lehre/WS00/analysis1/Vorlesung/node62.html</a>  
-**Binary XML** - XML Binary Characterization <a href="http://www.w3.org/XML/Binary/" class="urlextern" title="http://www.w3.org/XML/Binary/"  rel="nofollow">http://www.w3.org/XML/Binary/</a>  
+**Inverse Form** <a href="http://en.wikipedia.org/wiki/Ones%27_complement" class="urlextern" title="http://en.wikipedia.org/wiki/Ones%27_complement" rel="nofollow">http://en.wikipedia.org/wiki/Ones%27_complement</a>  
+**Two's Complement Form** <a href="http://en.wikipedia.org/wiki/Two%27s_complement" class="urlextern" title="http://en.wikipedia.org/wiki/Two%27s_complement" rel="nofollow">http://en.wikipedia.org/wiki/Two%27s_complement</a>  
+**<abbr title="Request for Comments">RFC</abbr>** - Request For Comment <a href="http://www.ietf.org/rfc.html" class="urlextern" title="http://www.ietf.org/rfc.html" rel="nofollow">http://www.ietf.org/rfc.html</a>  
+**MIME** - Multipurpose Internet Mail Extensions <a href="http://en.wikipedia.org/wiki/MIME" class="urlextern" title="http://en.wikipedia.org/wiki/MIME" rel="nofollow">http://en.wikipedia.org/wiki/MIME</a>  
+**UNICODE** - The character encoding system <a href="http://www.unicode.org" class="urlextern" title="http://www.unicode.org" rel="nofollow">http://www.unicode.org</a>  
+**UCS** - <a href="http://www.unicode.org" class="urlextern" title="http://www.unicode.org" rel="nofollow">http://www.unicode.org</a>  
+**UTF** - Unicode Transformation Format <a href="http://www.unicode.org" class="urlextern" title="http://www.unicode.org" rel="nofollow">http://www.unicode.org</a>  
+**INTEL** - Intel Corporation (C) <a href="http://www.intel.com" class="urlextern" title="http://www.intel.com" rel="nofollow">http://www.intel.com</a>  
+**IEEE** - Institute of Electrical and Electronics Engineers, Inc. <a href="http://www.ieee.com" class="urlextern" title="http://www.ieee.com" rel="nofollow">http://www.ieee.com</a>  
+**IEEE** - IEEE Standard for Binary Floating-Point Arithmetic (ANSI/IEEE Std 754-1985) <a href="http://en.wikipedia.org/wiki/IEEE754" class="urlextern" title="http://en.wikipedia.org/wiki/IEEE754" rel="nofollow">http://en.wikipedia.org/wiki/IEEE754</a>  
+**ISO** - International Standartization Organization <a href="http://www.iso.ch" class="urlextern" title="http://www.iso.ch" rel="nofollow">http://www.iso.ch</a>  
+**ANSI** - American National Standartization Organization <a href="http://www.ansi.org" class="urlextern" title="http://www.ansi.org" rel="nofollow">http://www.ansi.org</a>  
+**Alpha Coding** - Alpha Unary Number Coding <a href="http://en.wikipedia.org/wiki/Unary_coding" class="urlextern" title="http://en.wikipedia.org/wiki/Unary_coding" rel="nofollow">http://en.wikipedia.org/wiki/Unary_coding</a>  
+**Beta Coding** - Beta Binary Coding <a href="http://en.wikipedia.org/wiki/Binary_number" class="urlextern" title="http://en.wikipedia.org/wiki/Binary_number" rel="nofollow">http://en.wikipedia.org/wiki/Binary_number</a>  
+**Gama Coding** - Elias Gamma Number Coding <a href="http://en.wikipedia.org/wiki/Elias_Gamma_coding" class="urlextern" title="http://en.wikipedia.org/wiki/Elias_Gamma_coding" rel="nofollow">http://en.wikipedia.org/wiki/Elias_Gamma_coding</a>  
+**Convergence** - Mathematical Convergence <a href="http://en.wikipedia.org/wiki/Convergence" class="urlextern" title="http://en.wikipedia.org/wiki/Convergence" rel="nofollow">http://en.wikipedia.org/wiki/Convergence</a>  
+**Limes Superior** - Mathematical Limes Superior <a href="http://www.math.uni-sb.de/~ag-wittstock/lehre/WS00/analysis1/Vorlesung/node62.html" class="urlextern" title="http://www.math.uni-sb.de/~ag-wittstock/lehre/WS00/analysis1/Vorlesung/node62.html" rel="nofollow">http://www.math.uni-sb.de/~ag-wittstock/lehre/WS00/analysis1/Vorlesung/node62.html</a>  
+**Binary XML** - XML Binary Characterization <a href="http://www.w3.org/XML/Binary/" class="urlextern" title="http://www.w3.org/XML/Binary/" rel="nofollow">http://www.w3.org/XML/Binary/</a>  

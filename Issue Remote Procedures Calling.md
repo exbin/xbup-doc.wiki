@@ -10,11 +10,11 @@ Common data formats are encapsulated using functional rules which defines which 
 
 The solution should also include both stateful and stateless communication and support for transaction processing.
 
-One possible solution is to use the direct evaluation of received data without any special construction. Parameters would be equivalent parameters and attributes of the used block. This solution is not suitable for transaction processing, where it is more appropriate to use the initiation, termination and transaction identification during it&#039;s lifetime. To address this problem there should be enough to wrap sent data using appropriate block, in order to distinguish the data returned by the service from data returned by the remote function. These wrapping blocks (for the request and return value) should be possible to omitted after a deal with client.
+One possible solution is to use the direct evaluation of received data without any special construction. Parameters would be equivalent parameters and attributes of the used block. This solution is not suitable for transaction processing, where it is more appropriate to use the initiation, termination and transaction identification during it's lifetime. To address this problem there should be enough to wrap sent data using appropriate block, in order to distinguish the data returned by the service from data returned by the remote function. These wrapping blocks (for the request and return value) should be possible to omitted after a deal with client.
 
 ### Remote Command Processing
 
-Standard processing of the received command is to send a reply to the output channel. Primarily the root block is processed, optional auxiliary blocks may contain additional processing parameters. The actual execution task on the server side is fully in his responsibility. Sending the response may be started earlier than the known / send the result. As a call&#039;s return code the status code is returned and error conditions are defined as appropriate responses. Error conditions arising in the processing itself are not included in the basic definition of a remote call.
+Standard processing of the received command is to send a reply to the output channel. Primarily the root block is processed, optional auxiliary blocks may contain additional processing parameters. The actual execution task on the server side is fully in his responsibility. Sending the response may be started earlier than the known / send the result. As a call's return code the status code is returned and error conditions are defined as appropriate responses. Error conditions arising in the processing itself are not included in the basic definition of a remote call.
 
 Groups of error conditions:
 * Input processing errors
@@ -55,7 +55,7 @@ These errors occur when you run the handler and result is processed.
 
 In addition to own calls, we would certainly like to transmit the list of parameters. Seems appropriate to distinguish between mandatory and optional parameters.
 
-It seems to be meaningful to consider the named and unnamed parameters. Possible implementation might use directly block type definition&#039;s mechanism a catalog extension NAME for block&#039;s naming.
+It seems to be meaningful to consider the named and unnamed parameters. Possible implementation might use directly block type definition's mechanism a catalog extension NAME for block's naming.
 
 #### Named Parameters
 
@@ -91,8 +91,8 @@ The address here is represented similar to HTTP as a semi-structured text string
 
 The list of related links:
 
-**RPC** - Remote Procedure Call <a href="http://en.wikipedia.org/wiki/Remote_procedure_call" class="urlextern" title="http://en.wikipedia.org/wiki/Remote_procedure_call"  rel="nofollow">http://en.wikipedia.org/wiki/Remote_procedure_call</a>  
-**HTTP** - HyperText Transfer Protocol <a href="http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol" class="urlextern" title="http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol"  rel="nofollow">http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol</a>  
-**CORBA** - Common Object Request Broker Architecture <a href="http://en.wikipedia.org/wiki/Corba" class="urlextern" title="http://en.wikipedia.org/wiki/Corba"  rel="nofollow">http://en.wikipedia.org/wiki/Corba</a>  
-**WSDL** - Web Services Description Language <a href="http://en.wikipedia.org/wiki/Web_Services_Description_Language" class="urlextern" title="http://en.wikipedia.org/wiki/Web_Services_Description_Language"  rel="nofollow">http://en.wikipedia.org/wiki/Web_Services_Description_Language</a>  
+**RPC** - Remote Procedure Call <a href="http://en.wikipedia.org/wiki/Remote_procedure_call" class="urlextern" title="http://en.wikipedia.org/wiki/Remote_procedure_call" rel="nofollow">http://en.wikipedia.org/wiki/Remote_procedure_call</a>  
+**HTTP** - HyperText Transfer Protocol <a href="http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol" class="urlextern" title="http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol" rel="nofollow">http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol</a>  
+**CORBA** - Common Object Request Broker Architecture <a href="http://en.wikipedia.org/wiki/Corba" class="urlextern" title="http://en.wikipedia.org/wiki/Corba" rel="nofollow">http://en.wikipedia.org/wiki/Corba</a>  
+**WSDL** - Web Services Description Language <a href="http://en.wikipedia.org/wiki/Web_Services_Description_Language" class="urlextern" title="http://en.wikipedia.org/wiki/Web_Services_Description_Language" rel="nofollow">http://en.wikipedia.org/wiki/Web_Services_Description_Language</a>  
 **CRUD** -  

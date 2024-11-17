@@ -10,7 +10,7 @@ Protocol for remote procedure calls defines the way how to transmit parameters f
 
 ## Remote Command Execution
 
-XBUP framework service is typically running on network port 22594. When connected, it&#039;s expecting RPC request. When RPC request is received, it runs requested procedure and returns result when finished.
+XBUP framework service is typically running on network port 22594. When connected, it's expecting RPC request. When RPC request is received, it runs requested procedure and returns result when finished.
 
 Basic block for requesting method execution is Execute block with following parameters:
 

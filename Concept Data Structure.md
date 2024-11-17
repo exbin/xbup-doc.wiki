@@ -4,7 +4,7 @@ Protocol data structure concept describes how to store data in binary stream. Te
 
 ## Declared Conditions
 
-Requirements on the structure are derived from project&#039;s requirements with additional focus on compatibility and scalability of the implementation.
+Requirements on the structure are derived from project's requirements with additional focus on compatibility and scalability of the implementation.
 
 *Requirements:*
 
@@ -56,7 +56,7 @@ Examples (hexadecimal codes used):
 
 * Leaf block with fixed size and one attribute (3 bytes)
 
-<table class="inline">
+<table class="table inline">
 	<tr class="row0">
 		<th class="col0"> APL </th><th class="col1"> DPL </th><th class="col2"> Attribute </th>
 	</tr>
@@ -67,7 +67,7 @@ Examples (hexadecimal codes used):
 
 * Terminated leaf block with one attribute (4 bytes)
 
-<table class="inline">
+<table class="table inline">
 	<tr class="row0">
 		<th class="col0"> APL </th><th class="col1"> DPL </th><th class="col2"> Attribute </th><th class="col3"> Termination Block </th>
 	</tr>
@@ -78,7 +78,7 @@ Examples (hexadecimal codes used):
 
 * Node block with one attribute and one child (6 bytes)
 
-<table class="inline">
+<table class="table inline">
 	<tr class="row0">
 		<th class="col0"> APL </th><th class="col1"> DPL </th><th class="col2"> Attribute </th><th class="col3"> Child </th>
 	</tr>
@@ -89,7 +89,7 @@ Examples (hexadecimal codes used):
 
 ## Data Block
 
-Data block is block which doesn&#039;t have any attributes.
+Data block is block which doesn't have any attributes.
 
 If data block have data part size set to 0, it is called **empty block**.  
 If data block have data part size set to infinity, data part is processed using following algorithm:  
@@ -102,7 +102,7 @@ Examples (hexadecimal codes used):
 
 * Empty block with fixed size (2 bytes)
 
-<table class="inline">
+<table class="table inline">
 	<tr class="row0">
 		<th class="col0"> APL </th><th class="col1"> DPL </th>
 	</tr>
@@ -113,7 +113,7 @@ Examples (hexadecimal codes used):
 
 * Terminated empty block (4 bytes)
 
-<table class="inline">
+<table class="table inline">
 	<tr class="row0">
 		<th class="col0"> APL </th><th class="col1"> DPL </th><th class="col2"> Data </th>
 	</tr>
@@ -124,7 +124,7 @@ Examples (hexadecimal codes used):
 
 * Data block with fixed size and one byte of data (3 bytes)
 
-<table class="inline">
+<table class="table inline">
 	<tr class="row0">
 		<th class="col0"> APL </th><th class="col1"> DPL </th><th class="col2"> Data </th>
 	</tr>
@@ -147,7 +147,7 @@ The structure of the document encoded using XBUP is structured as follows:
     <table border="1" cellpadding="0" cellspacing="0" style="border-color: gray" width="100%" bgcolor="#FFCCCC"><tr><td style="border-color: gray; text-align:center; color: #808080;" width="100%">
       Subblock's Attribute Part
     </td></tr><tr><td width="100%" style="border-color: gray; text-align:center; color: #808080;">
-      Subblock's Data Part<br/>
+      Subblock's Data Part  
       ...
     </td></tr></table>
     ...
@@ -175,7 +175,7 @@ DWord(4xUBNatural) - ProtocolSignature = 58 42 00 XXh (&quot;XB&quot; + developm
 
 Protocol version 0 is reserved for the protocol development stage. The development version then specify particular structure of the document and any incompatible changes shall be reflected in a change to this value.
 
-If the stream contains no other data, then it&#039;s called an **empty document** and is technically not valid. Otherwise, the data is processed as a single block, and data after that block are called **extended area**. This should allow the use of protocol to be usable as a header for generally infinite bitstream.
+If the stream contains no other data, then it's called an **empty document** and is technically not valid. Otherwise, the data is processed as a single block, and data after that block are called **extended area**. This should allow the use of protocol to be usable as a header for generally infinite bitstream.
 
 One reason to use header is that in some operating systems file name extension is not used to distinguish the type of file, but just the first bytes of the content are usually accessed. The header can be interpreted as a 32-bit identification number and 16-bit version number. It is assumed that the final version will have different document header.
 

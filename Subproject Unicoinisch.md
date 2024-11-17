@@ -8,7 +8,7 @@ The UniCoIniSch project (Universal Communication Inicialization Schema) should s
 
 ## Motivation
 
-If you&#039;d like to make contact with alien civilizations, how would you proceed? One option is to use what you can assume that with them in common, which may be for example the logic. Assuming that both parties knows same logic and managed to logically deduced communication pattern, it may be assumed that they should both be able to understand and to establish mutual communication.
+If you'd like to make contact with alien civilizations, how would you proceed? One option is to use what you can assume that with them in common, which may be for example the logic. Assuming that both parties knows same logic and managed to logically deduced communication pattern, it may be assumed that they should both be able to understand and to establish mutual communication.
 
 *The project might be seen as a particular variant of universal translator used in the series Star Trek ![:-)](images/smileys/icon_smile.gif)*
 

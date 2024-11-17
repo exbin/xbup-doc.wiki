@@ -62,11 +62,11 @@ Third similar extension is used for writing extensive comments on the specificat
 
 * String Identification
 
-This extension is considered for unique string identification codes used for catalog items. It&#039;s similar to names extension, but there will be only one unique value per node, probably using English language.
+This extension is considered for unique string identification codes used for catalog items. It's similar to names extension, but there will be only one unique value per node, probably using English language.
 
 * Icons
 
-Another extension is to provide a catalog data for graphic representation of individual catalog&#039;s items using icons. Use of several possible resolutions of the bitmap, language-dependent icons or also vector formats will be considered later.
+Another extension is to provide a catalog data for graphic representation of individual catalog's items using icons. Use of several possible resolutions of the bitmap, language-dependent icons or also vector formats will be considered later.
 
 ### Use Cases
 
@@ -75,15 +75,15 @@ Web service will be used for the following cases (Use Cases):
 Client Application:
 
 * Retrieve a file and display tree structure
-* Retrieve a document and valid type&#039;s ranges
+* Retrieve a document and valid type's ranges
 * View information about items (blocks)
 
 Web Service:
 
-* User&#039;s operations:
+* User's operations:
   * Browsing a list of defined formats, groups, blocks and attributes and their linking
   * Browsing a list of owners of items
-* Item owner&#039;s operations (includes user&#039;s operations):
+* Item owner's operations (includes user's operations):
   * Editing items
   * Creating and deleting items and subitems
   * Managing links
@@ -110,5 +110,5 @@ It is expected that the catalog will only expand and the specifications will not
 
 To communicate with the catalog it will be necessary to design an interface (remote method invocation), because the internal database is not likely to have fixed structure. Interface should provide wide set of methods including:
 
-* Methods to allow full or differential export of the catalog&#039;s content
+* Methods to allow full or differential export of the catalog's content
 * Access to perform validation of the document

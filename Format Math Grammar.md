@@ -84,4 +84,4 @@ Grammars can be compared, processed into union, intersection, difference, comple
 
 List of resources, and relevant literature references.
 
-**Formal Grammars** <a href="http://en.wikipedia.org/wiki/Formal_grammar" class="urlextern" title="http://en.wikipedia.org/wiki/Formal_grammar"  rel="nofollow">http://en.wikipedia.org/wiki/Formal_grammar</a>  
+**Formal Grammars** <a href="http://en.wikipedia.org/wiki/Formal_grammar" class="urlextern" title="http://en.wikipedia.org/wiki/Formal_grammar" rel="nofollow">http://en.wikipedia.org/wiki/Formal_grammar</a>  

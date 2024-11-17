@@ -1,6 +1,6 @@
 # Level 0: Tree Structure
 
-Lowest protocol&#039;s level defines basic tree structure using two primitive types.
+Lowest protocol's level defines basic tree structure using two primitive types.
 * Binary blob (sequence of bytes)
 * Non-negative integer number with unlimited dynamic length
 
@@ -73,7 +73,7 @@ If **dataPartSize = infinity** for node block then sequence of data blocks is en
 
 ### Document Parsing Grammar
 
-When ignoring infinite data part size and terminators, it&#039;s possible to simplify grammar to following rules:
+When ignoring infinite data part size and terminators, it's possible to simplify grammar to following rules:
 ```
 Document ::= header + Block + data
 Block ::= begin + Attributes + Blocks + end | begin + data + end

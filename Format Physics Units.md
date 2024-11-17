@@ -60,7 +60,7 @@ BEReal - PeriodLength
 
 #### Type of Time Data
 
-It&#039;s possible to store time in multiple types of units, be it second, or for example half-life of deuterium at absolute zero. It is necessary to distinguish type. In the future it may be possible to define a time period based on quark oscillation, if it will be constant and independent of external conditions. Until then …
+It's possible to store time in multiple types of units, be it second, or for example half-life of deuterium at absolute zero. It is necessary to distinguish type. In the future it may be possible to define a time period based on quark oscillation, if it will be constant and independent of external conditions. Until then …
 
 \- Version 0: Reserved  
 \- Version 1: CesiumBased Time  
@@ -72,7 +72,7 @@ BReal - CesiumTime
 
 \- Version 2: Calendar TimeStamp  
 
-It&#039;s represented as a real number that indicates the time in years from particular event.
+It's represented as a real number that indicates the time in years from particular event.
 
 BReal - CalendarTimeStamp  
 

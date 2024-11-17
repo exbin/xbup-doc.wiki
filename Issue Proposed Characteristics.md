@@ -35,7 +35,7 @@ This feature should allow the identification of the type / meaning / characteris
 
 These properties are not directly concerned by protocol specification to a specific level, but rather a way of working with a document from the outside.
 
-#### Document&#039;s Merging
+#### Document's Merging
 
 Merging is meant here as parallel processing of multiple files with the same structure of the contents which have some type of connection. It occurs in a situation where a pair of files share the same tree and particular blocks bear the information which is equivalent to one set of the combined blocks.
 
@@ -45,7 +45,7 @@ An example of that is more relevant to current XBUP protocol, is the catalog. Ba
 
 The main consideration, which is concerned with is the definition distribution of the document on the basic (level 1) and other single files, which may, for example, introduce the text descriptions in the same tree in different languages, or icons, or types of attributes and inheritance. These separate files will contain the same tree, and the problem is mainly in the processing of more such documents, or problems with their inconsistencies and so on.
 
-#### Document&#039;s Comparision
+#### Document's Comparision
 
 In the case of comparing the two documents problems with the order blocks may appear and the use of different compression and transformation. For this reason, it would be appropriate to propose the canonical form of the document (similar to the XML). The second thing is to design a format for storing the differences of two documents, with the possibility of its applications.
 
@@ -115,7 +115,7 @@ The full description of communication is to be sent first, and its likely to sta
 
 Considerations of programming interpretations:
 
-As like other formats, it&#039;s possible to interpret a date as a prescription program. For example, in the image: Decompress and print. It can be considered as:
+As like other formats, it's possible to interpret a date as a prescription program. For example, in the image: Decompress and print. It can be considered as:
 
 * scripting language (similar to XSLT)
 * including processing attributes, for example, enlarge the image
@@ -127,6 +127,6 @@ The aim of course is to ensure that the data are as abstract as possible. For ex
 
 ## Other Characteristics
 
-* Borders of attributes usability - It&#039;s possible to consider the attributes as it would be appropriate to bring it as a separate block. For example, the size of the image, to provide way how to link it, should be listed as a separate block?\\Proposal 1: Use attributes only as managing links\\Each value should own its own block, and attributes would only link to it, or even no, if for the type of block was distinguished on what attribute type is relevant here.
+* Borders of attributes usability - It's possible to consider the attributes as it would be appropriate to bring it as a separate block. For example, the size of the image, to provide way how to link it, should be listed as a separate block?\\Proposal 1: Use attributes only as managing links\\Each value should own its own block, and attributes would only link to it, or even no, if for the type of block was distinguished on what attribute type is relevant here.
 * Realization of compound attributes - If we as an attribute called real number, it must be implemented as a sequence of two whole numbers (see UBReal), or as two numbers X-Base, X-Mantis? Or consider the real numbers as a separate block?
 * Communication protocol - It will be appropriate to propose RPC communication protocol for accessing documents in a XBUP format style - it will send and parse the block on the server side, perform operations on the block …

@@ -26,7 +26,7 @@ For maintenance purposes it should be possible to mark individual movable parts 
 
 ### Catalog Basis
 
-The necessary basic part of the catalog are components which provides support for different levels of the catalog. The aim is to enable the external definition of specifications independent on the operating system and application that process the file. It consists of the list of definitions of documents specifications, where items are the same type or the type of definition of the group. Catalog can be interpreted as a single file, and download it as it or it&#039;s possible to access the required subsection using communication protocol.
+The necessary basic part of the catalog are components which provides support for different levels of the catalog. The aim is to enable the external definition of specifications independent on the operating system and application that process the file. It consists of the list of definitions of documents specifications, where items are the same type or the type of definition of the group. Catalog can be interpreted as a single file, and download it as it or it's possible to access the required subsection using communication protocol.
 
 #### Level 1
 

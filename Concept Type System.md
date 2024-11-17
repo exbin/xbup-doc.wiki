@@ -48,7 +48,7 @@ To store types, there is catalog of types provided, where various type declarati
 
 The following chart shows the ER diagram of the type definition in the catalog of types, including the tree hierarchy of categories of the definitions:
 
-![Type definition&#039;s ER diagram](images/concept/diagram4.png)
+![Type definition's ER diagram](images/concept/diagram4.png)
 
 Diagram source file <a href="/old/dokuwiki/lib/exe/fetch.php?media=en:doc:devel:progress:images:diagram4.dia" class="media mediafile mf_dia" title="en:doc:devel:progress:images:diagram4.dia (2.5 KB)">diagram4.dia</a>
 
@@ -64,7 +64,7 @@ This block is used for unknown block types or data padding.
 
 ### Declaration
 
-Declaration block determines the allowed range of groups. This block should be located at the beginning of each file, if the application didn&#039;t provide any static/special meaning, but it might be used anywhere inside document as well.
+Declaration block determines the allowed range of groups. This block should be located at the beginning of each file, if the application didn't provide any static/special meaning, but it might be used anywhere inside document as well.
 
 *Block: Basic (0) / Document Declaration (1)*
 
@@ -85,7 +85,7 @@ Format declaration allows you use either declaration from catalog or local forma
 
 ```
 +CatalogFormatSpecPath catalogFormatSpecPath - Specification of format defined as path in catalog
-+Natural formatSpecRevision - Specification&#039;s revision number
++Natural formatSpecRevision - Specification's revision number
 FormatDefinition formatDefinition
 ```
 
@@ -120,7 +120,7 @@ Group declaration allows you use either declaration from catalog or local group 
 
 ```
 +CatalogGroupSpecPath catalogGroupSpecPath - Specification of format defined as path in catalog
-+Natural groupSpecRevision - Specification&#039;s revision number
++Natural groupSpecRevision - Specification's revision number
 GroupDefinition groupDefinition
 ```
 
@@ -155,7 +155,7 @@ Block declaration allows you use either declaration from catalog or local block 
 
 ```
 +CatalogBlockSpecPath catalogBlockSpecPath - Specification of format defined as path in catalog
-+Natural blockSpecRevision - Specification&#039;s revision number
++Natural blockSpecRevision - Specification's revision number
 BlockDefinition blockDefinition
 ```
 
@@ -206,7 +206,7 @@ Block allows to define parameters count for particular specification definition.
 
 ## Type Context
 
-For each block, there is type context which provides mapping of particular block type (as defined above) to particular declaration/definition. Context is typically same for block and it&#039;s children, except for **declaration** block and it&#039;s **formatDeclaration** parameter, which affects context of **documentRoot** block and also incrementally affects group and block definitions which can use block types already defined in currently processed declaration.
+For each block, there is type context which provides mapping of particular block type (as defined above) to particular declaration/definition. Context is typically same for block and it's children, except for **declaration** block and it's **formatDeclaration** parameter, which affects context of **documentRoot** block and also incrementally affects group and block definitions which can use block types already defined in currently processed declaration.
 
 ## Document Validity
 
