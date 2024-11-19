@@ -26,5 +26,5 @@ You can learn more about this project by reading following sections:
 
 [[Use Cases]]  
 [[Goals]]  
-[Scope](project_scope)  
+[[Project Scope]]  
 [[Project Logo]]  
