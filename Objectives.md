@@ -14,7 +14,7 @@ Protocol design should cover following areas:
 * **Data types** - Declaration of data types and build-in types
 * **Data transformations** - Support for data transformations, like compression, encryption and so on
 
-[More details about protocol's design](Protocol).
+[More details about protocol's design concepts](Concepts).
 
 ## Prototype Implementation
 
@@ -26,4 +26,4 @@ Free and open source prototype implementation in Java is currently underway. It 
 * **Editor tool** - Basic tool for viewing and edition
 * **Sample applications and files** - Applications and files for demonstration purposes
 
-[More details about prototype implementation](Implementation).
+[More details about prototype implementation](Prototype-Implementation).

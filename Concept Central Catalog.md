@@ -34,7 +34,7 @@ The following ER Diagram shows the chosen variant scheme:
 
 ![Diagram 1](images/concept/diagram1.png)
 
-Diagram source file <a href="images/concept/diagram1.dia" class="media mediafile mf_dia">diagram1.dia</a>
+Diagram source file [diagram1.dia](images/concept/diagram1.dia)
 
 Catalog should also allow to store transformations and other conversions as they will be introduced on level 2.
 
@@ -42,7 +42,7 @@ Other considered variant might be the following structure:
 
 ![Catalog ERD diagram](images/concept/diagram3.png)
 
-Diagram source file <a href="images/concept/diagram3.dia" class="media mediafile mf_dia">diagram3.dia</a>
+Diagram source file [diagram3.dia](images/concept/diagram3.dia)
 
 ## Catalog Extensions
 

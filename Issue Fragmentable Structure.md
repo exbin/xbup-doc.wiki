@@ -1,6 +1,6 @@
 # Issues Fragmentable Structure
 
-This document is part of the eXtensible Binary Universal Protocol project documentation. Provides description...
+When data are not available or produced in sequence, it is useful to support fragmentable structure which allows to store data in out-of-order manner.
 
 ## Fragmentable Structure
 
@@ -13,7 +13,7 @@ This is a transformational type of data-block tree. Individual clusters has cons
 UBClusterIndex - Next Block  
 UBENatural - SubBlockPartSize  
 UBClusterIndex - First SubBlock  
-... 
+...  
 UBClusterIndex - Last SubBlock  
 UBNatural - DataPartSize  
 UBNatural - MainBlockPartSize  

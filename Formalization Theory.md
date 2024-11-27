@@ -8,17 +8,18 @@ XBUP as a universal protocol should allow to represent any data as much unambigu
 
 ### Data Representation
 
-The aim of Protocol is to represent data in the form of bit sequences, where this sequence may be potentially infinitely long. Bit]] is the basic unit of information and for the formalization bits will be represent as the empty set for bit 0 and set containing only an empty set as a bit 1, which means value range is the set B = { &empty;, {&empty;} }, also known directly as 2.
+The aim of Protocol is to represent data in the form of bit sequences, where this sequence may be potentially infinitely long. Bit]] is the basic unit of information and for the formalization bits will be represent as the empty set for bit 0 and set containing only an empty set as a bit 1, which means value range is the set B = { ∅, {∅} }, also known directly as 2.
 
-Range field is then sequence of bits N x B. There is then defined order by components. For the set of natural numbers N there is standard order &lt; defined as &empty; &lt; {&empty;}
+Range field is then sequence of bits N x B. There is then defined order by components. For the set of natural numbers N there is standard order < defined as ∅ < {∅}
 
 This order is the total order, as defined:
-* irreflexive - not exist any x: x &lt; x
-* asymmetric - for each x and y: x &lt; y &and; y &lt; x &rArr; x = y
-* transitive - for every x, y, and z: x &lt; y &and; y &lt; z &rArr; x &lt; z
-* Every nonempty subset has a smallest element - for each set P: P &sube; S exits x such as for each y &isin; P holds: x = y &or; x &lt; y
 
-Instances of data representation is then function f: N &rarr; B &isin; N x B. Each instance can keep only countable amount of data. Instance is called finite if and only if: &exist; x: &forall; y: y &gt; x &rArr; f(y) = 0.
+* irreflexive - not exist any x: x < x
+* asymmetric - for each x and y: x < y ∧ y < x ⇒ x = y
+* transitive - for every x, y, and z: x < y ∧ y < z ⇒ x < z
+* Every nonempty subset has a smallest element - for each set P: P ⊆ S exits x such as for each y ∈ P holds: x = y ∨ x < y
+
+Instances of data representation is then function f: N → B ∈ N x B. Each instance can keep only countable amount of data. Instance is called finite if and only if: ∃ x: ∀ y: y > x ⇒ f(y) = 0.
 
 ### Universal Protocol Theory
 
@@ -40,4 +41,4 @@ For the representation of the countable sets it is not possible to use previous 
 
 ## Links
 
-<a href="http://en.wikipedia.org/wiki/Bit" class="urlextern" title="http://en.wikipedia.org/wiki/Bit" rel="nofollow">http://en.wikipedia.org/wiki/Bit</a>  
+[https://en.wikipedia.org/wiki/Bit](https://en.wikipedia.org/wiki/Bit)  

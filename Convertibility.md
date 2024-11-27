@@ -45,7 +45,7 @@ Interface to identify available functions provided by remote interface.
 
 ## Links
 
-**RPC** - Remote Procedure Call <a href="http://en.wikipedia.org/wiki/Remote_procedure_call" class="urlextern" title="http://en.wikipedia.org/wiki/Remote_procedure_call" rel="nofollow">http://en.wikipedia.org/wiki/Remote_procedure_call</a>  
-**HTTP** - HyperText Transfer Protocol <a href="http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol" class="urlextern" title="http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol" rel="nofollow">http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol</a>  
-**WSDL** - Web Services Description Language <a href="http://en.wikipedia.org/wiki/Web_Services_Description_Language" class="urlextern" title="http://en.wikipedia.org/wiki/Web_Services_Description_Language" rel="nofollow">http://en.wikipedia.org/wiki/Web_Services_Description_Language</a>  
-**CRUD** - Create, Replace, Update, Delete <a href="http://en.wikipedia.org/wiki/Create,_read,_update_and_delete" class="urlextern" title="http://en.wikipedia.org/wiki/Create,_read,_update_and_delete" rel="nofollow">http://en.wikipedia.org/wiki/Create,_read,_update_and_delete</a>  
+**RPC** - Remote Procedure Call [https://en.wikipedia.org/wiki/Remote_procedure_call](https://en.wikipedia.org/wiki/Remote_procedure_call)  
+**HTTP** - HyperText Transfer Protocol [https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol)  
+**WSDL** - Web Services Description Language [https://en.wikipedia.org/wiki/Web_Services_Description_Language](https://en.wikipedia.org/wiki/Web_Services_Description_Language)  
+**CRUD** - Create, Replace, Update, Delete [https://en.wikipedia.org/wiki/Create,_read,_update_and_delete](https://en.wikipedia.org/wiki/Create,_read,_update_and_delete)  

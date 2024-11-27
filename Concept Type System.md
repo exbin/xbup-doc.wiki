@@ -50,7 +50,7 @@ The following chart shows the ER diagram of the type definition in the catalog o
 
 ![Type definition's ER diagram](images/concept/diagram4.png)
 
-Diagram source file <a href="/old/dokuwiki/lib/exe/fetch.php?media=en:doc:devel:progress:images:diagram4.dia" class="media mediafile mf_dia" title="en:doc:devel:progress:images:diagram4.dia (2.5 KB)">diagram4.dia</a>
+Diagram source file [diagram4.dia](images/concept/diagram4.dia)
 
 ### Basic Group
 

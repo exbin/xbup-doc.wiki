@@ -1,16 +1,16 @@
-Formalization: Number's Encoding</h1>
+# Formalization: Number's Encoding
 
 This document is part of the eXtensible Binary Universal Protocol project documentation. Provides description of the used types of encoding and development of their formal approval.
 
 ## SLRUB Encoding
 
-As the basic encoding of the natural numbers for the protocol is used the SLRUB encoding. It is a variant of gamma encoding, so far known as recursive unary-binary encoding, resulting from applying the requirements of the characteristics of the code. The emergence of encoding is described in the <a href="?wiki/doc/devel/progress/encoding" class="wikilink1" title="en:doc:devel:progress:encoding">number's encoding</a> document. With the extension of the referred argumentation it should be possible to formalize this encoding as the most appropriate option technique of the natural numbers representation.
+As the basic encoding of the natural numbers for the protocol is used the SLRUB encoding. It is a variant of gamma encoding, so far known as recursive unary-binary encoding, resulting from applying the requirements of the characteristics of the code. The emergence of encoding is described in the [number's encoding](Progress-Numbers-Encoding) document. With the extension of the referred argumentation it should be possible to formalize this encoding as the most appropriate option technique of the natural numbers representation.
 
 ### Formalization of the Conditions
 
 Following requirements which must complied for the proposed encoding have been established. …
 
-<em>Specified requirements:</em>
+*Specified requirements:*
 * **Encoding of the numbers of any big value** - The basic requirement is to allow to encode any large number. Can not be considered only big enough reserved size, since the format would lose its universality.
 
 This can be summarized in the following statement:  
@@ -40,5 +40,5 @@ b) In the value of Mantissa: The binary code is a sequence of bits of the Value 
 
 The list of resources, literature and relevant links:
 
-**Church Thesis** - <a href="http://en.wikipedia.org/wiki/Church_thesis" class="urlextern" title="http://en.wikipedia.org/wiki/Church_thesis" rel="nofollow">http://en.wikipedia.org/wiki/Church_thesis</a>  
-**Turing Machine** - <a href="http://en.wikipedia.org/wiki/Turing_machine" class="urlextern" title="http://en.wikipedia.org/wiki/Turing_machine" rel="nofollow">http://en.wikipedia.org/wiki/Turing_machine</a>  
+**Church Thesis** - [https://en.wikipedia.org/wiki/Church_thesis](https://en.wikipedia.org/wiki/Church_thesis)  
+**Turing Machine** - [https://en.wikipedia.org/wiki/Turing_machine](https://en.wikipedia.org/wiki/Turing_machine)  

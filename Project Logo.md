@@ -8,7 +8,8 @@ There are some logo design proposals:
 
 * Logos by HajdaM
   * Old logos (used up to release 12)  
-![XB](images/logo/hajdam/xbup_logo.png) ![XBLogo](images/logo/hajdam/xblogo_src.png)
+![XB](images/logo/hajdam/xbup_logo.png)
+![XBLogo](images/logo/hajdam/xblogo_src.png)
   * Alternative logo  
 ![XBUP Maskot2](images/logo/hajdam/xbup_maskot5.png)
 

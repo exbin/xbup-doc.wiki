@@ -2,12 +2,12 @@
 
 The primary goal of this project is to create a communication protocol / data format with the following characteristics, ordered by priority:
 
-* **Universal** - Capable of representation of any type of data, suitable for wide use including streaming, long-term storage and parallel accessing</li>
-* **Independent** - Not tightly linked to a particular spoken language, product, company, processing architecture or programming language</li>
-* **Declarative** - Self sufficient for data type definition and with the ability to build data types by combining existing ones</li>
-* **Normative** - Providing reference form for data representation</li>
-* **Flexible** - Support for data transformations, compatibility and extensibility handling</li>
-* **Efficient** - Effective data compacting / compression support for plain binary and structured data</li>
+* **Universal** - Capable of representation of any type of data, suitable for wide use including streaming, long-term storage and parallel accessing
+* **Independent** - Not tightly linked to a particular spoken language, product, company, processing architecture or programming language
+* **Declarative** - Self sufficient for data type definition and with the ability to build data types by combining existing ones
+* **Normative** - Providing reference form for data representation
+* **Flexible** - Support for data transformations, compatibility and extensibility handling
+* **Efficient** - Effective data compacting / compression support for plain binary and structured data
 
 [More details about what is project trying to achieve](Motivation)
 

@@ -6,7 +6,7 @@ This should be usable for example to get idea how is the internal structure of p
 
 This document is not final and it's also incomplete.
 
-For full specification, please see other parts of [protocol specification](Specification) in documentation.
+For full specification, please see other parts of [protocol specification](https://xbup.exbin.org/specification) in documentation.
 
 ## Tree Structure (Level 0)
 
