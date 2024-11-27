@@ -4,7 +4,7 @@ This document is part of the eXtensible Binary Universal Protocol project docume
 
 ## Stream Processing
 
-To work with the data represented as XBUP protocol, it is appropriate to offer programmers the opportunity to use data streaming technology]]. In the current programming languages there are often such techniques already implemented, especially for the processing sequence of bytes. Native structure can be either extended for the purpose of the Protocol, or at least used as a good basis for an optimized <a href="?wiki/doc/support/libs/xbstreams" class="wikilink2" title="en:doc:support:libs:xbstreams" rel="nofollow">implementation of the construction</a>. This may bring many advantages, such as speeding up development, interfacing with programs that support the stream processing.
+To work with the data represented as XBUP protocol, it is appropriate to offer programmers the opportunity to use data streaming technology. In the current programming languages there are often such techniques already implemented, especially for the processing sequence of bytes. Native structure can be either extended for the purpose of the Protocol, or at least used as a good basis for an optimized [implementation of the construction](Prototype-Stream). This may bring many advantages, such as speeding up development, interfacing with programs that support the stream processing.
 
 ## Aspects of the Stream Processing
 It is possible to distinguish data streams depending on the type of items and how the stream control management. Various aspects are leading to the possible implementation of possible hierarchies either under the application of different on types of items on the respective levels of the Protocol, or under the granularity of the transmitted items. It is also possible to replace some of the items to references of their definitions, which may be also possible to include into the stream.
@@ -24,7 +24,7 @@ Transmitted items (tokens) constitutes a unit of the stream. The basic unit of i
 
 #### Binary Data Classes
 
-Individual tokens are described in the document [block structure](Progress-Data-Stream-Structure), alternatively in the description of the <a href="?wiki/doc/support/libs/xbparsers" class="wikilink2" title="en:doc:support:libs:xbparsers" rel="nofollow">pull parser</a> implementation.
+Individual tokens are described in the document [block structure](Progress-Data-Stream-Structure), alternatively in the description of the [pull parser](Prototype-Parser) implementation.
 
 Tokens vary depending on the level of the Protocol.
 
@@ -125,5 +125,5 @@ Like in the case of the transformation layer of the protocol, it is appropriate 
 
 The list of resources, literature and relevant links:
 
-**Point-to-Point** - A two points data link <a href="http://en.wikipedia.org/wiki/Point-to-point_(telecommunications)" class="urlextern" title="http://en.wikipedia.org/wiki/Point-to-point_(telecommunications)" rel="nofollow">http://en.wikipedia.org/wiki/Point-to-point_(telecommunications)</a>  
-**Stream Processing** - Programmer's approach of the stream processing <a href="http://en.wikipedia.org/wiki/Stream_processing" class="urlextern" title="http://en.wikipedia.org/wiki/Stream_processing" rel="nofollow">http://en.wikipedia.org/wiki/Stream_processing</a>  
+**Point-to-Point** - A two points data link [https://en.wikipedia.org/wiki/Point-to-point_(telecommunications)](https://en.wikipedia.org/wiki/Point-to-point_(telecommunications))  
+**Stream Processing** - Programmer's approach of the stream processing [https://en.wikipedia.org/wiki/Stream_processing](https://en.wikipedia.org/wiki/Stream_processing)  

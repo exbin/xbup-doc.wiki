@@ -4,7 +4,7 @@ This document is part of the eXtensible Binary Universal Protocol project docume
 
 ## Remote Procedures Calling
 
-Protocol for remote procedure calls defines the way how to transmit parameters for remote procedure calls and how to return results and interface to identify available functions, especially those potentially remote. The goal is to provide a foundation for XBUP-based communication protocol built as alternative to protocols like <a href="#links" title="en:doc:devel:issues:rcall ↵" class="wikilink1">HTTP</a>, <a href="#links" title="en:doc:devel:issues:rcall ↵" class="wikilink1">XML-RPC</a>, <a href="#links" title="en:doc:devel:issues:rcall ↵" class="wikilink1">WSDL</a>, <a href="#links" title="en:doc:devel:issues:rcall ↵" class="wikilink1">CORBA</a> and more.
+Protocol for remote procedure calls defines the way how to transmit parameters for remote procedure calls and how to return results and interface to identify available functions, especially those potentially remote. The goal is to provide a foundation for XBUP-based communication protocol built as alternative to protocols like [HTTP](#Links), [XML-RPC](#Links), [WSDL](#Links), [CORBA](#Links) and more.
 
 Common data formats are encapsulated using functional rules which defines which operations using the given data to be performed. Functional rules are implemented similarly as a function of the programs. They had list of parameters and the target to where result should be returned. Therefore it describes how to handle exceptions and how to define the type of result and parameters. Effort is focused on building a solution as close as possible to the XBUP protocol, so data transferred using this protocol may be used as part of the calls.
 
@@ -91,8 +91,8 @@ The address here is represented similar to HTTP as a semi-structured text string
 
 The list of related links:
 
-**RPC** - Remote Procedure Call <a href="http://en.wikipedia.org/wiki/Remote_procedure_call" class="urlextern" title="http://en.wikipedia.org/wiki/Remote_procedure_call" rel="nofollow">http://en.wikipedia.org/wiki/Remote_procedure_call</a>  
-**HTTP** - HyperText Transfer Protocol <a href="http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol" class="urlextern" title="http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol" rel="nofollow">http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol</a>  
-**CORBA** - Common Object Request Broker Architecture <a href="http://en.wikipedia.org/wiki/Corba" class="urlextern" title="http://en.wikipedia.org/wiki/Corba" rel="nofollow">http://en.wikipedia.org/wiki/Corba</a>  
-**WSDL** - Web Services Description Language <a href="http://en.wikipedia.org/wiki/Web_Services_Description_Language" class="urlextern" title="http://en.wikipedia.org/wiki/Web_Services_Description_Language" rel="nofollow">http://en.wikipedia.org/wiki/Web_Services_Description_Language</a>  
+**RPC** - Remote Procedure Call [https://en.wikipedia.org/wiki/Remote_procedure_call](https://en.wikipedia.org/wiki/Remote_procedure_call)  
+**HTTP** - HyperText Transfer Protocol [https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol)  
+**CORBA** - Common Object Request Broker Architecture [https://en.wikipedia.org/wiki/Corba](https://en.wikipedia.org/wiki/Corba)  
+**WSDL** - Web Services Description Language [https://en.wikipedia.org/wiki/Web_Services_Description_Language](https://en.wikipedia.org/wiki/Web_Services_Description_Language)  
 **CRUD** -  

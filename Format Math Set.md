@@ -16,7 +16,7 @@ XBUPProject/Math/Set/FiniteSet
 
 UBNumber ItemsCount  
 
-Elements can be addressed using integer in the range 0 .. n-1. Individual elements can be represented by natural numbers with a defined order.
+Elements can be addressed using integer in the range < 0 .. n-1 >. Individual elements can be represented by natural numbers with a defined order.
 
 Another options are the countably and uncountably large set.
 

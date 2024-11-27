@@ -10,7 +10,7 @@ The basic proposal of the catalog is designed as a tree hierarchy with defined o
 
 The catalog is divided into several levels, which correspond to each level of the protocol. Test version of the catalog will be implemented over relational database, therefore it will be used for the design of ERD model. That will be extended by the specifications of each class and interface design, which will be later accessible by client applications.
 
-You can read about the description of the specific implementation of the catalog, if you can look at relevant parts of the [catalog service documentation](Webcatalog).
+You can read about the description of the specific implementation of the catalog, if you can look at relevant parts of the [catalog service documentation](Prototype-Catalog-Service).
 
 ### Requested Characteristics
 
@@ -83,7 +83,7 @@ In addition to the basic catalog there can be defined various extensions as need
 
 NAME extension adds the text names to the individual blocks, with the possibility of multilingual names. Name will be used for various human interfaces for a better understanding of the block data meaning. The will most likely given certain restrictions on the block names, or there may be used more simultaneous names with different kinds of restrictions and with possible conversions between them. There will be restrictions, for example like the prohibition of the spaces, or restrictions on case sensitiveness or exclusion of special characters and similar cases.
 
-More relevant information can be found in the chapter about [human interfaces](Human Interfaces).
+More relevant information can be found in the chapter about [human interfaces](Issue-Human-Interfaces).
 
 #### Textual Descriptions
 
@@ -111,6 +111,6 @@ This interface provides a complete image of all data in the catalog. For these p
 
 Especially when we want to create a local copy of the catalog for processing on own computer, all data including all the information about the format / group / block will be downloaded. However, the descriptions are usually focused on a single language.
 
-##### Reading for Validation-only Purposes
+#### Reading for Validation-only Purposes
 
 In case we need to do basic validation only, there is basic specification. Information from extensions might be read later to make complete local copy.

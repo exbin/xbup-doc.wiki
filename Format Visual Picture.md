@@ -120,7 +120,7 @@ Examples of the field is the triplets of RGB values using byte ranges. octet of 
 
 ### Plane of the Reflection and Absorption
 
-This plane is primarily applicable for optically viewable data. This is a trinary function that returns two real values in the interval &lt;0,1&gt;, which determine the indexes of the reflection and absorption. Three input parameters specify coordinates and frequency. Physical meaning is plane that the frequency of the radiation targeting to the point F (X, Y) under any angled is divided into three parts, namely the part that passes, another of which is reflected and the part that is absorbed (absorbed).
+This plane is primarily applicable for optically viewable data. This is a trinary function that returns two real values in the interval <0,1>, which determine the indexes of the reflection and absorption. Three input parameters specify coordinates and frequency. Physical meaning is plane that the frequency of the radiation targeting to the point F (X, Y) under any angled is divided into three parts, namely the part that passes, another of which is reflected and the part that is absorbed (absorbed).
 
 - Version 0: Standard AbsorbingPlane
 
@@ -215,9 +215,7 @@ Blok: Standard Palette Bitmap
 
 ## Links
 
-* Links to related resources
-* Links to similar formats
-  * PNG Format <a href="http://www.libpng.org/pub/png/" class="urlextern" title="http://www.libpng.org/pub/png/" rel="nofollow">http://www.libpng.org/pub/png/</a>
-  * JPEG Format <a href="http://www.jpeg.org/" class="urlextern" title="http://www.jpeg.org/" rel="nofollow">http://www.jpeg.org/</a>
-  * TIFF Format <a href="http://partners.adobe.com/public/developer/tiff/index.html" class="urlextern" title="http://partners.adobe.com/public/developer/tiff/index.html" rel="nofollow">http://partners.adobe.com/public/developer/tiff/index.html</a>
-  * BMP Format <a href="http://msdn.microsoft.com/library/default.asp?url=/library/en-us/gdi/bitmaps_99ir.asp?frame=true" class="urlextern" title="http://msdn.microsoft.com/library/default.asp?url=/library/en-us/gdi/bitmaps_99ir.asp?frame=true" rel="nofollow">http://msdn.microsoft.com/library/default.asp?url=/library/en-us/gdi/bitmaps_99ir.asp?frame=true</a>
+PNG Format [https://www.libpng.org/pub/png/](https://www.libpng.org/pub/png/)  
+JPEG Format [https://www.jpeg.org/](https://www.jpeg.org/)  
+TIFF Format [https://partners.adobe.com/public/developer/tiff/index.html](https://partners.adobe.com/public/developer/tiff/index.html)  
+BMP Format [https://msdn.microsoft.com/library/default.asp?url=/library/en-us/gdi/bitmaps_99ir.asp?frame=true](https://msdn.microsoft.com/library/default.asp?url=/library/en-us/gdi/bitmaps_99ir.asp?frame=true)

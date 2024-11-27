@@ -65,5 +65,5 @@ Structure of the file is as follows:
 
 ## Links
 
-[Matroska] Multimedia Container, <abbr title="Uniform Resource Locator">URL</abbr>: <a href="http://www.matroska.org" class="urlextern" title="http://www.matroska.org" rel="nofollow">http://www.matroska.org</a>  
-[EBML] Extensible Binary Markup Language, <abbr title="Uniform Resource Locator">URL</abbr>: <a href="http://ebml.sf.net" class="urlextern" title="http://ebml.sf.net" rel="nofollow">http://ebml.sf.net</a>  
+**Matroska** Multimedia Container, <abbr title="Uniform Resource Locator">URL</abbr>: [https://www.matroska.org](https://www.matroska.org)  
+**EBML** Extensible Binary Markup Language, <abbr title="Uniform Resource Locator">URL</abbr>: [https://ebml.sf.net](https://ebml.sf.net)  

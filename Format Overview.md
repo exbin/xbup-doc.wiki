@@ -9,18 +9,18 @@ Individual formats can be classified according to various criteria.
 ### Classification Based on the Science Discipline
 
 This classification is defined to encompass the various fields of scientific areas.
-* [Mathematics](Format-Mathematical-Data-Formats)
-* [Physics](Format-Physical-Data-Formats)
+* [Mathematics](Format-Math-Overview)
+* [Physics](Format-Physics-Overview)
 * [Chemistry](Format-Chemistry)
 * [Biology](Format-Biology)
-* [Information Technology](Format-Programming-Data-Formats)
-* [Social Sciences (sociology, philosophy, psychology and language sciences)](Format-Social-Data-Formats)
+* [Information Technology](Format-Programming-Overview)
+* [Social Sciences (sociology, philosophy, psychology and language sciences)](Format-Social-Overview)
 
 ### Classification by Human Body Senses
 
 Groups of formats belongs to different category depending on which particular receptor is able to process them.
-* Eyesight ([visual](Format-Visual-Formats))
-* Hearing ([sound](Format-Audio-Formats))
+* Eyesight ([visual](Format-Visual-Overview))
+* Hearing ([sound](Format-Audio-Overview))
 * Touch/tactile/pressure (haptic)
 * Smell
 * Taste
@@ -46,5 +46,5 @@ It is also possible to differentiate formats according to areas of human activit
 ### Combined Data Formats
 
 Many representations of data items exceeds the above categorization, for example:
-* [Text](Format-Textual-Formats) (meaning, graphic design, pronunciation)
+* [Text](Format-Text-Overview) (meaning, graphic design, pronunciation)
 * [Model](Format-Model) (physical meaning, graphic design)

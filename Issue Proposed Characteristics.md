@@ -7,17 +7,17 @@ This document is part of the eXtensible Binary Universal Protocol project docume
 
 At higher levels there should be further extensions declared, which should provide a new useful characteristics for protocol. It has not yet been decided on what specific level or if even should them be included in the project.
 
-### Document Structure
+## Document Structure
 
 The following properties are involved in the internal structure of the Protocol. Most of them are listed in the draft of the levels.
 
-#### Order of Blocks
+### Order of Blocks
 
 In the case of equivalent blocks it may be possible to reorder.
 
 It is appropriate to allow insertion of additional optional blocks both before and after essential blocks. Yet interlacing of these blocks might not be too appropriate. The range of allowed orders of blocks will be be probably reconsidered.
 
-#### Condensation of the Document
+### Condensation of the Document
 
 The aim here is to achieve a reduction in the size of the output format using some of the following techniques:
 
@@ -27,15 +27,15 @@ The aim here is to achieve a reduction in the size of the output format using so
 
 These operations should not result in restrictions on other characteristics such as scalability. Will be probably reconsidered.
 
-#### Block Type Recognizing
+### Block Type Recognizing
 
 This feature should allow the identification of the type / meaning / characteristics of the block without any knowledge of the complete specifications. For example, in the case of block transformation it could be useful to recognize that the block can be obtained only after the application of transformation. These characteristics could also have a relation with inheritance and the meaning of extended blocks.
 
-### Document Processing
+## Document Processing
 
 These properties are not directly concerned by protocol specification to a specific level, but rather a way of working with a document from the outside.
 
-#### Document's Merging
+### Document's Merging
 
 Merging is meant here as parallel processing of multiple files with the same structure of the contents which have some type of connection. It occurs in a situation where a pair of files share the same tree and particular blocks bear the information which is equivalent to one set of the combined blocks.
 
@@ -45,31 +45,31 @@ An example of that is more relevant to current XBUP protocol, is the catalog. Ba
 
 The main consideration, which is concerned with is the definition distribution of the document on the basic (level 1) and other single files, which may, for example, introduce the text descriptions in the same tree in different languages, or icons, or types of attributes and inheritance. These separate files will contain the same tree, and the problem is mainly in the processing of more such documents, or problems with their inconsistencies and so on.
 
-#### Document's Comparision
+### Document's Comparision
 
 In the case of comparing the two documents problems with the order blocks may appear and the use of different compression and transformation. For this reason, it would be appropriate to propose the canonical form of the document (similar to the XML). The second thing is to design a format for storing the differences of two documents, with the possibility of its applications.
 
 At a later stage it would also be appropriate to define more precisely isomorfisms and equivalent block expressions, as well as the degree of similarity for various essential blocks.
 
-##### Canonical Form of a Document
+#### Canonical Form of a Document
 
 Like in the case of XML, there will need to create a so-called normal form, the form in which it is possible to compare the documents to conformity. The foundation can not be uncompressed form, because compression also reflects a certain feature. Probably there will be also a system of multiple levels.
 
-##### Difference Algorithms
+#### Difference Algorithms
 
 Generally, you can always compare the data files due to their binary form. However, as is the case with text files, the comparison considers the structure of the command-line, there will be proposed algorithms to compare the two documents appropriate to format XBUP, considering the block structure of the document. Possibly also an application which will be able create a file of the differences, which will also allow to apply such data to obtain new version of the file from old one. Data blocks will be compared to the conventional methods for binary formats.
 
-### Grammars
+## Grammars
 
 It will be appropriate to establish a basic protocol grammar. Perhaps it is possible to distinguish grammar under different levels of detail and in accordance with the established protocol. Most detailed is a complete system for controlling the order of bit sequences. It should  verify the basic validity at that level.
 
 Other option is the system of parser transition. That describes in what sequence it is possible to pull, or send items matching the format structure.
 
-#### Full Binary Grammar
+### Full Binary Grammar
 
 The aim of this grammar is to provide way how to validate the document, for each level.(or at least lower levels)
 
-### Other Blocks
+## Other Blocks
 
 Example: addressing multiple blocks
 
@@ -95,7 +95,7 @@ Elements with higher index than the number of items might store additional infor
 * Proposal 2: Only that block is a list is defined. Count of items equals count of subblocks
 * Proposal 3: Count of item and links on all items included
 
-### Catalog Architecture
+## Catalog Architecture
 
 Catalog can be organized in a single tree, or there may be independent tree for each declaration type.
 
@@ -127,6 +127,8 @@ The aim of course is to ensure that the data are as abstract as possible. For ex
 
 ## Other Characteristics
 
-* Borders of attributes usability - It's possible to consider the attributes as it would be appropriate to bring it as a separate block. For example, the size of the image, to provide way how to link it, should be listed as a separate block?\\Proposal 1: Use attributes only as managing links\\Each value should own its own block, and attributes would only link to it, or even no, if for the type of block was distinguished on what attribute type is relevant here.
+* Borders of attributes usability - It's possible to consider the attributes as it would be appropriate to bring it as a separate block. For example, the size of the image, to provide way how to link it, should be listed as a separate block?  
+  Proposal 1: Use attributes only as managing links  
+  Each value should own its own block, and attributes would only link to it, or even no, if for the type of block was distinguished on what attribute type is relevant here.  
 * Realization of compound attributes - If we as an attribute called real number, it must be implemented as a sequence of two whole numbers (see UBReal), or as two numbers X-Base, X-Mantis? Or consider the real numbers as a separate block?
 * Communication protocol - It will be appropriate to propose RPC communication protocol for accessing documents in a XBUP format style - it will send and parse the block on the server side, perform operations on the block …

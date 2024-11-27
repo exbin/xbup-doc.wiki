@@ -25,7 +25,7 @@ The assigned address in the catalog: XBUPProject / Math / Grammar
 
 Based on constraints on the shape of the rules of grammar are usually divided into following four groups:
 * Type 0 - General grammar: There are no restrictions
-* Type 1 - Context-sensitive grammar: Each rule must have following schema: (α → β) ⇒ |α| &lt; |β|.
+* Type 1 - Context-sensitive grammar: Each rule must have following schema: (α → β) ⇒ |α| < |β|.
 * Type 2 - Context-free grammar: Rules must have form A → α where |α| &gt; 1, possibly with the exception of S → ε, where S is not on the left side of any rule.
 * Type 3 - Regular Grammar: Rules are of the form A → aB, possibly with the exception of S → ε, where S is not on the left side of any rule.
 
@@ -84,4 +84,4 @@ Grammars can be compared, processed into union, intersection, difference, comple
 
 List of resources, and relevant literature references.
 
-**Formal Grammars** <a href="http://en.wikipedia.org/wiki/Formal_grammar" class="urlextern" title="http://en.wikipedia.org/wiki/Formal_grammar" rel="nofollow">http://en.wikipedia.org/wiki/Formal_grammar</a>  
+**Formal Grammars** - [https://en.wikipedia.org/wiki/Formal_grammar](https://en.wikipedia.org/wiki/Formal_grammar)  

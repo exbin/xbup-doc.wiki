@@ -434,8 +434,8 @@ Any additional encodings might be described in other parts of the documentation.
 
 ## Links
 
-**IEEE** - IEEE Standard for Binary Floating-Point Arithmetic (ANSI/IEEE Std 754-1985) <a href="http://en.wikipedia.org/wiki/IEEE754" class="urlextern" title="http://en.wikipedia.org/wiki/IEEE754" rel="nofollow">http://en.wikipedia.org/wiki/IEEE754</a>  
-**Two's Complement Form** <a href="http://en.wikipedia.org/wiki/Two%27s_complement" class="urlextern" title="http://en.wikipedia.org/wiki/Two%27s_complement" rel="nofollow">http://en.wikipedia.org/wiki/Two%27s_complement</a>  
-**Alpha Coding** - Alpha Unary Number Coding <a href="http://en.wikipedia.org/wiki/Unary_coding" class="urlextern" title="http://en.wikipedia.org/wiki/Unary_coding" rel="nofollow">http://en.wikipedia.org/wiki/Unary_coding</a>  
-**Beta Coding** - Beta Binary Coding <a href="http://en.wikipedia.org/wiki/Binary_number" class="urlextern" title="http://en.wikipedia.org/wiki/Binary_number" rel="nofollow">http://en.wikipedia.org/wiki/Binary_number</a>  
-**Gama Coding** - Elias Gamma Number Coding <a href="http://en.wikipedia.org/wiki/Elias_Gamma_coding" class="urlextern" title="http://en.wikipedia.org/wiki/Elias_Gamma_coding" rel="nofollow">http://en.wikipedia.org/wiki/Elias_Gamma_coding</a>  
+**IEEE** - IEEE Standard for Binary Floating-Point Arithmetic (ANSI/IEEE Std 754-1985) [https://en.wikipedia.org/wiki/IEEE754](https://en.wikipedia.org/wiki/IEEE754)  
+**Two's Complement Form** [https://en.wikipedia.org/wiki/Two%27s_complement](https://en.wikipedia.org/wiki/Two%27s_complement)  
+**Alpha Coding** - Alpha Unary Number Coding [https://en.wikipedia.org/wiki/Unary_coding](https://en.wikipedia.org/wiki/Unary_coding)  
+**Beta Coding** - Beta Binary Coding [https://en.wikipedia.org/wiki/Binary_number](https://en.wikipedia.org/wiki/Binary_number)  
+**Gama Coding** - Elias Gamma Number Coding [https://en.wikipedia.org/wiki/Elias_Gamma_coding](https://en.wikipedia.org/wiki/Elias_Gamma_coding)  

@@ -8,7 +8,7 @@ Specific encoding of numbers is a fundamental basis of the entire protocol desig
 
 Basic procedure is a combination of three techniques: Encoding on a fixed count of bits, the application of the indentation (recursion) and predefined value with its length.
 
-To meet the basic requirement to allow any coding numbers, probably already the simplest [unary encoding alpha](Encoding) would be sufficient. But this coding is totally unsatisfactory due to its wasting on space. On the other side as regards to the space-usage is the [binary encoding beta](#Links) which is coding individual bits as a value in exponent of two. This code, however, requires the definition of length and can not be directly used. The resulting code was therefore gradually constructed as a combinations of these two variants, and exclusion of inappropriate or impractical codes. From the number of suitable varieties there were selected those which seemed to be the most appropriate for the protocol needs.
+To meet the basic requirement to allow any coding numbers, probably already the simplest [unary encoding alpha](Concept-Numerical-Encoding) would be sufficient. But this coding is totally unsatisfactory due to its wasting on space. On the other side as regards to the space-usage is the [binary encoding beta](#Links) which is coding individual bits as a value in exponent of two. This code, however, requires the definition of length and can not be directly used. The resulting code was therefore gradually constructed as a combinations of these two variants, and exclusion of inappropriate or impractical codes. From the number of suitable varieties there were selected those which seemed to be the most appropriate for the protocol needs.
 
 ### Declared Conditions
 
@@ -26,7 +26,7 @@ Declared Requirements:
 
 ### Unary Encoding
 
-Unary encoding seems to be as old as the human king itself (how many fingers, the value of many bars on the wall of the cave, so many killed Mammoths ![:-)](images/smileys/icon_smile.gif)). The most known variant of the encoding in an infinite bit stream is the alpha encoding, which bears the same number of bits ending with the opposite bit. This encoding does not include natural numbers only without 0, which is needed, therefore similar encoding with the initial value of 0 is used. This sequence can be interpreted in other ways as well as, for example: The numbers belong to the language (1*0), providing an algebra of whole numbers with a constant (0) and successor operations (1), or as a binary code of single values stop with block of value 0. Bits are read from the input stream and when the bit 1 is received, the successor is used, otherwise the reading will stop and return the number of bits of value 1. The numbers in this format should be for their own processing data files transferred to the internal computer memory, implemented in the form, which can be processed more efficiently, for example, in binary encoding, which is described in the next paragraph.
+Unary encoding seems to be as old as the human king itself (how many fingers, the value of many bars on the wall of the cave, so many killed Mammoths ![:-)](images/smileys/icon_smile.gif). The most known variant of the encoding in an infinite bit stream is the alpha encoding, which bears the same number of bits ending with the opposite bit. This encoding does not include natural numbers only without 0, which is needed, therefore similar encoding with the initial value of 0 is used. This sequence can be interpreted in other ways as well as, for example: The numbers belong to the language (1*0), providing an algebra of whole numbers with a constant (0) and successor operations (1), or as a binary code of single values stop with block of value 0. Bits are read from the input stream and when the bit 1 is received, the successor is used, otherwise the reading will stop and return the number of bits of value 1. The numbers in this format should be for their own processing data files transferred to the internal computer memory, implemented in the form, which can be processed more efficiently, for example, in binary encoding, which is described in the next paragraph.
 
 ### Binary Encoding
 
@@ -141,7 +141,7 @@ First is the value Length, which is a natural number, including 0. It is coded a
 
 Value of Value is binary encoded on a bit sequences depending on the Length as follows:
 
-If Length&lt;ClusterSize + 1 then length of Value is (Length+1)&ast;ClusterSize else Value has length Length&ast;(ClusterSize+1)
+If Length < ClusterSize + 1 then length of Value is (Length+1)&ast;ClusterSize else Value has length Length&ast;(ClusterSize+1)
 
 As it is now possible to see if it is constant ClusterSize = -1, the entire encoding becomes the standard unary coding, which can be seen from the context of recursion and algebra with the successor referred earlier. In other cases it determines the size of the clusters as ClusterSize + 1 that extended the length of the value. This is useful for the alignment of the bits n-tuples, such as byte octets (eight bits), with a corresponding value ClusterSize = 7.
 
@@ -164,7 +164,7 @@ Best to show it on another example.
  ...
 ```
 
-<em>Generally, the prefix is 0FFh:</em>
+*Generally, the prefix is 0FFh:*
 
 ```
  11111111 N xxxxxxxx .. xxxxxxxx  = 0..2^( 8*(N + 8))
@@ -283,7 +283,7 @@ What will be the interpretation of the same example:
 
 ### UBNumber Encoding Forms
 
-Unlike the definition of the number's encoding the encoding of other types of numbers is more or less automatic matter. Like in the previous case, also now we want to encode the whole, real, and other numbers. Additionally the condition that the ClusterSize&gt;= 0 was set, sequence of bits 0 must always reflect the true value of 0. More precise specifications and examples of conversion algorithms can be found in the protocol specification. The following encodings for different types of numbers are derived from UBNumber encoding.
+Unlike the definition of the number's encoding the encoding of other types of numbers is more or less automatic matter. Like in the previous case, also now we want to encode the whole, real, and other numbers. Additionally the condition that the ClusterSize>= 0 was set, sequence of bits 0 must always reflect the true value of 0. More precise specifications and examples of conversion algorithms can be found in the protocol specification. The following encodings for different types of numbers are derived from UBNumber encoding.
 
 *Note: Conversion algorithms for recursive encoding variant without linear limitation will be fixed later.*
 
@@ -306,7 +306,7 @@ For encoding of natural numbers with zero, or the Omega Set, there is the coding
  ...
 ```
 
-*Value encoding* (value &gt;&gt; data stream)
+*Value encoding* (value >> data stream)
 
 ```
   Value := Hodnota
@@ -327,7 +327,7 @@ For encoding of natural numbers with zero, or the Omega Set, there is the coding
   write binary Value
 ```
 
-*Value decoding* (data stream &gt;&gt; value)
+*Value decoding* (data stream >> value)
 
 ```
   read prefix or Length
@@ -515,9 +515,9 @@ The advantages of the selected form of encoding include, for example, the mantis
 
 Some numbers with endless development will be possible to store using higher mathematical algorithms and blocks, such as using recursion. Binary form of numbers is simply the best for the bit stream data.
 
-<em>Examples of the type UBReal</em>
+*Examples of the type UBReal*
 
-<em>- numbers with zero mantissa:</em>
+*- numbers with zero mantissa:*
 
 ```
     ...
@@ -536,7 +536,7 @@ Some numbers with endless development will be possible to store using higher mat
   ...
 ```
 
-<em>- other numbers with different mantisses:</em><br/>
+*- other numbers with different mantisses:*  
 
 ```
   <span style="color:green">0</span><span style="color:magenta">1</span>111111  <span style="color:green">0</span><span style="color:magenta">0</span>000001                   = -2
@@ -549,7 +549,7 @@ Some numbers with endless development will be possible to store using higher mat
   <span style="color:green">0</span><span style="color:magenta">0</span>000001  <span style="color:green">0</span><span style="color:magenta">1</span>111111                   = 1.5
 ```
 
-<em>Value encoding</em>
+*Value encoding*
 ```
   Base := 0
   Mantissa := 0
@@ -570,7 +570,7 @@ Some numbers with endless development will be possible to store using higher mat
   write UBInteger Mantissa
 ```
 
-<em>Value decoding</em>
+*Value decoding*
 
 ```
   Base := read UBInteger
@@ -609,7 +609,7 @@ Again, another extension is this time to add constants for the +-infinity to rea
    01000000 00000000                     = -infinity
 ```
 
-<em>Examples of the UBEReal type</em>
+*Examples of the UBEReal type*
 
 ```
  <span style="color:green">10</span><span style="color:magenta">1</span>11111 11111111  <span style="color:green">0</span><span style="color:magenta">0</span>000000           = -7Fh
@@ -622,7 +622,7 @@ Again, another extension is this time to add constants for the +-infinity to rea
  ...
 ```
 
-<em>UBReal value conversion</em>
+*UBReal value conversion*
 
 ```
   if (Base=0 and Mantissa=0) then Value := 0 else (
@@ -645,7 +645,7 @@ So far the last approved type is the type of encoding real numbers in the interv
 
 Základní úvaha vycházela z toho, že bude nutné kódovat posloupnost čísel s postupně prostoucím rozvojem. První hodnoty musí být samozřejmě 0 a 1, dále je předpokládáno pořadí postupně na poloviny dělených zlomků bez opakování, tedy 1/2, 1/4, 3/4, 1/8, 3/8, 5/8, 7/8, 1/16, 3/16 atd. Nakonec však bylo požadováno pouze to, aby byly skupiny zlomků se stejným zalomením v pořadí za sebou a bez opakování a použito bylo přidání tečky za celé číslo a otočení pořadí bitů, takže místo do vyšších hodnot porostou do vyšší přesnosti. Tento algoritmus vyžaduje použití netriviální operace reverze pořadí bitů.
 
-<em>Příklad převodu</em>
+*Příklad převodu*
 
 ```
 0010111 =&gt;<sup>(-1)</sup> 0010110 =&gt;<sup>(reverse order)</sup> 0110100 =&gt;<sup>("0." add)</sup> 0.0110100 =&gt;<sup>(calculate)</sup> 0.25 + 0.125 + 0,03125 = 0,40625
@@ -653,7 +653,7 @@ Základní úvaha vycházela z toho, že bude nutné kódovat posloupnost číse
 
 Uveďme si příklady několika prvních hodnot ve formátu UBRatio:
 
-<em>kód, binární tvar skutečné hodnoty, zlomkový tvar</em>
+**kód, binární tvar skutečné hodnoty, zlomkový tvar**
 
 ```
   <span style="color:green">0</span>0000000  0                          = 0
@@ -671,7 +671,7 @@ Uveďme si příklady několika prvních hodnot ve formátu UBRatio:
   ...
 ```
 
-<em>Dekódování hodnoty</em>
+**Dekódování hodnoty**
 
 ```
   Přečti UBNatural Value
@@ -687,7 +687,7 @@ Uveďme si příklady několika prvních hodnot ve formátu UBRatio:
   )
 ```
 
-<em>Kódování hodnoty</em>
+**Kódování hodnoty**
 
 ```
   Je-li (Hodnota=0 nebo Hodnota=1) potom ( Value := Hodnota ) jinak (
@@ -710,7 +710,7 @@ Uveďme si příklady několika prvních hodnot ve formátu UBRatio:
 
 There is, fortunately, available a variant of the encoding without the reversing the order of bits which uses a simple shift. It also uses more natural order of fractions.
 
-<em>Example conversion</em>
+*Example conversion*
 
 ```
 0010111 =&gt;<sup>(-1)</sup> 0010110 =&gt;<sup>(*2+1)</sup>
@@ -718,7 +718,7 @@ There is, fortunately, available a variant of the encoding without the reversing
 0.25 + 0.125 + 0,03125 = 0,40625 = 13/32
 ```
 
-<em>Example values of the UBRatio type</em>
+*Example values of the UBRatio type*
 
 ```
   <span style="color:green">0</span>0000000  0                          = 0
@@ -736,7 +736,8 @@ There is, fortunately, available a variant of the encoding without the reversing
   ...
 ```
 
-<em>Value decoding</em>
+*Value decoding*
+
 ```
   Value := Input
   if not (Value=0 or Value=1) then (
@@ -747,7 +748,7 @@ There is, fortunately, available a variant of the encoding without the reversing
   write UBNatural Value
 ```
 
-<em>Value encoding</em>
+*Value encoding*
 
 ```
   Value := read UBNatural
@@ -794,21 +795,21 @@ Especially the following questions have not been sufficiently argumented so far:
 
 The list of resources, literature and relevant links:
 
-**Inverse Form** <a href="http://en.wikipedia.org/wiki/Ones%27_complement" class="urlextern" title="http://en.wikipedia.org/wiki/Ones%27_complement" rel="nofollow">http://en.wikipedia.org/wiki/Ones%27_complement</a>  
-**Two's Complement Form** <a href="http://en.wikipedia.org/wiki/Two%27s_complement" class="urlextern" title="http://en.wikipedia.org/wiki/Two%27s_complement" rel="nofollow">http://en.wikipedia.org/wiki/Two%27s_complement</a>  
-**<abbr title="Request for Comments">RFC</abbr>** - Request For Comment <a href="http://www.ietf.org/rfc.html" class="urlextern" title="http://www.ietf.org/rfc.html" rel="nofollow">http://www.ietf.org/rfc.html</a>  
-**MIME** - Multipurpose Internet Mail Extensions <a href="http://en.wikipedia.org/wiki/MIME" class="urlextern" title="http://en.wikipedia.org/wiki/MIME" rel="nofollow">http://en.wikipedia.org/wiki/MIME</a>  
-**UNICODE** - The character encoding system <a href="http://www.unicode.org" class="urlextern" title="http://www.unicode.org" rel="nofollow">http://www.unicode.org</a>  
-**UCS** - <a href="http://www.unicode.org" class="urlextern" title="http://www.unicode.org" rel="nofollow">http://www.unicode.org</a>  
-**UTF** - Unicode Transformation Format <a href="http://www.unicode.org" class="urlextern" title="http://www.unicode.org" rel="nofollow">http://www.unicode.org</a>  
-**INTEL** - Intel Corporation (C) <a href="http://www.intel.com" class="urlextern" title="http://www.intel.com" rel="nofollow">http://www.intel.com</a>  
-**IEEE** - Institute of Electrical and Electronics Engineers, Inc. <a href="http://www.ieee.com" class="urlextern" title="http://www.ieee.com" rel="nofollow">http://www.ieee.com</a>  
-**IEEE** - IEEE Standard for Binary Floating-Point Arithmetic (ANSI/IEEE Std 754-1985) <a href="http://en.wikipedia.org/wiki/IEEE754" class="urlextern" title="http://en.wikipedia.org/wiki/IEEE754" rel="nofollow">http://en.wikipedia.org/wiki/IEEE754</a>  
-**ISO** - International Standartization Organization <a href="http://www.iso.ch" class="urlextern" title="http://www.iso.ch" rel="nofollow">http://www.iso.ch</a>  
-**ANSI** - American National Standartization Organization <a href="http://www.ansi.org" class="urlextern" title="http://www.ansi.org" rel="nofollow">http://www.ansi.org</a>  
-**Alpha Coding** - Alpha Unary Number Coding <a href="http://en.wikipedia.org/wiki/Unary_coding" class="urlextern" title="http://en.wikipedia.org/wiki/Unary_coding" rel="nofollow">http://en.wikipedia.org/wiki/Unary_coding</a>  
-**Beta Coding** - Beta Binary Coding <a href="http://en.wikipedia.org/wiki/Binary_number" class="urlextern" title="http://en.wikipedia.org/wiki/Binary_number" rel="nofollow">http://en.wikipedia.org/wiki/Binary_number</a>  
-**Gama Coding** - Elias Gamma Number Coding <a href="http://en.wikipedia.org/wiki/Elias_Gamma_coding" class="urlextern" title="http://en.wikipedia.org/wiki/Elias_Gamma_coding" rel="nofollow">http://en.wikipedia.org/wiki/Elias_Gamma_coding</a>  
-**Convergence** - Mathematical Convergence <a href="http://en.wikipedia.org/wiki/Convergence" class="urlextern" title="http://en.wikipedia.org/wiki/Convergence" rel="nofollow">http://en.wikipedia.org/wiki/Convergence</a>  
-**Limes Superior** - Mathematical Limes Superior <a href="http://www.math.uni-sb.de/~ag-wittstock/lehre/WS00/analysis1/Vorlesung/node62.html" class="urlextern" title="http://www.math.uni-sb.de/~ag-wittstock/lehre/WS00/analysis1/Vorlesung/node62.html" rel="nofollow">http://www.math.uni-sb.de/~ag-wittstock/lehre/WS00/analysis1/Vorlesung/node62.html</a>  
-**Binary XML** - XML Binary Characterization <a href="http://www.w3.org/XML/Binary/" class="urlextern" title="http://www.w3.org/XML/Binary/" rel="nofollow">http://www.w3.org/XML/Binary/</a>  
+**Inverse Form** [https://en.wikipedia.org/wiki/Ones%27_complement](https://en.wikipedia.org/wiki/Ones%27_complement)  
+**Two's Complement Form** [https://en.wikipedia.org/wiki/Two%27s_complement](https://en.wikipedia.org/wiki/Two%27s_complement)  
+**<abbr title="Request for Comments">RFC</abbr>** - Request For Comment [https://www.ietf.org/rfc.html](https://www.ietf.org/rfc.html)  
+**MIME** - Multipurpose Internet Mail Extensions [https://en.wikipedia.org/wiki/MIME](https://en.wikipedia.org/wiki/MIME)  
+**UNICODE** - The character encoding system [https://www.unicode.org](https://www.unicode.org)  
+**UCS** - [https://www.unicode.org](https://www.unicode.org)  
+**UTF** - Unicode Transformation Format [https://www.unicode.org](https://www.unicode.org)  
+**INTEL** - Intel Corporation (C) [https://www.intel.com](https://www.intel.com)  
+**IEEE** - Institute of Electrical and Electronics Engineers, Inc. [https://www.ieee.com](https://www.ieee.com)  
+**IEEE** - IEEE Standard for Binary Floating-Point Arithmetic (ANSI/IEEE Std 754-1985) [https://en.wikipedia.org/wiki/IEEE754](https://en.wikipedia.org/wiki/IEEE754)  
+**ISO** - International Standartization Organization [https://www.iso.ch](https://www.iso.ch)  
+**ANSI** - American National Standartization Organization [https://www.ansi.org](https://www.ansi.org)  
+**Alpha Coding** - Alpha Unary Number Coding [https://en.wikipedia.org/wiki/Unary_coding](https://en.wikipedia.org/wiki/Unary_coding)  
+**Beta Coding** - Beta Binary Coding [https://en.wikipedia.org/wiki/Binary_number](https://en.wikipedia.org/wiki/Binary_number)  
+**Gama Coding** - Elias Gamma Number Coding [https://en.wikipedia.org/wiki/Elias_Gamma_coding](https://en.wikipedia.org/wiki/Elias_Gamma_coding)  
+**Convergence** - Mathematical Convergence [https://en.wikipedia.org/wiki/Convergence](https://en.wikipedia.org/wiki/Convergence)  
+**Limes Superior** - Mathematical Limes Superior [https://www.math.uni-sb.de/~ag-wittstock/lehre/WS00/analysis1/Vorlesung/node62.html](https://www.math.uni-sb.de/~ag-wittstock/lehre/WS00/analysis1/Vorlesung/node62.html)  
+**Binary XML** - XML Binary Characterization [https://www.w3.org/XML/Binary/](https://www.w3.org/XML/Binary/)  

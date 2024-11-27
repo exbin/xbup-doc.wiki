@@ -16,4 +16,4 @@ It is also possible to include full list of performed modifications.
 
 Another related area is about property rights, or authorized use of the product.
 
-Related parts [Personal Information](Format-Social-Person), [Conditions](Format-Physical-Conditions), [Used Tools](Format-Misc-Tools).
+Related parts [Personal Information](Format-Social-Person), [Conditions](Format-Physics-Conditions), [Used Tools](Format-Misc-Tools).

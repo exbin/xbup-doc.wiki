@@ -23,7 +23,7 @@ Transmitted items (tokens) constitutes a unit of the stream. The basic unit of i
 
 #### Binary Data Classes
 
-Individual tokens are described in the document <a href="?wiki/doc/devel/progress/structure" class="wikilink1" title="en:doc:devel:progress:structure">block structure</a>.
+Individual tokens are described in the document [block structure](Progress-Data-Stream-Structure).
 
 Tokens vary depending on the level of the protocol.
 
@@ -240,6 +240,6 @@ Skip(Count)
 
 ## Links
 
-Parsing - <a href="http://en.wikipedia.org/wiki/Parsing" class="urlextern" title="http://en.wikipedia.org/wiki/Parsing" rel="nofollow">http://en.wikipedia.org/wiki/Parsing</a>  
-XML Pull Parsing - <a href="http://www.xmlpull.org" class="urlextern" title="http://www.xmlpull.org" rel="nofollow">http://www.xmlpull.org</a>  
-XML Document Object Model - <a href="http://www.w3.org/XML/DOM" class="urlextern" title="http://www.w3.org/XML/DOM" rel="nofollow">http://www.w3.org/XML/DOM</a>  
+Parsing - [https://en.wikipedia.org/wiki/Parsing](https://en.wikipedia.org/wiki/Parsing)  
+XML Pull Parsing - [https://www.xmlpull.org](https://www.xmlpull.org)  
+XML Document Object Model - [https://www.w3.org/XML/DOM](https://www.w3.org/XML/DOM)  

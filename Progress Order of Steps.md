@@ -34,11 +34,11 @@ Data must be encoded into bit sequence because of following reasons:
 * bit is basic unit of information - bit as a smallest and basic unit from theory of information should be basis for data interchange
 * sequence of items of same type - Even it is possible to have items of different types, it is not practical and much more nice seems to be using sequence of items of same type
 
-Into that sequence its needed to convert higher data types. For that purposes it is important to choose proper encoding and block structure. Used encoding and reasons for it are described into [number encoding](Encoding) chapter and way how to express block structure is in [block structure](Structure) chapter.
+Into that sequence its needed to convert higher data types. For that purposes it is important to choose proper encoding and block structure. Used encoding and reasons for it are described into [number encoding](Progress-Numbers-Encoding) chapter and way how to express block structure is in [block structure](Progress-Data-Stream-Structure) chapter.
 
 ### Data Abstraction
 
-Unless own encoding it is necessary to attach data abstraction like for example data type identification and relationship's information. For that purposes there would be catalog defined, which should be able to store such metainformation. Because of big complexity protocol should be probably scaled into multiple levels. About that, there are relevant parts as [item types](Types) chapter, [block transformation](Block Transformation) and [specifications catalog](catalog) chapter.
+Unless own encoding it is necessary to attach data abstraction like for example data type identification and relationship's information. For that purposes there would be catalog defined, which should be able to store such metainformation. Because of big complexity protocol should be probably scaled into multiple levels. About that, there are relevant parts as [item types](Progress-Introduction-of-the-Types) chapter, [block transformation](Progress-Block-Transformation) and [specifications catalog](Progress-Catalog-of-Specifications) chapter.
 
 ### Data Processing
 

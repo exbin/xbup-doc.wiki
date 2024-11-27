@@ -71,7 +71,7 @@ And for how restrictive the conditions are expressed, it will be appropriate to 
 * Problem with computation complexity of the limitations
 * Way and direction of the bit sequences and parameter values
 
-In the case of restrictions of parameter values it is possible to define limitation using regular expressions, which have sufficient expression power to express simple conditions, such as = &amp;lt; &amp;gt; and various finite enumerations. Expression of the condition “lesser than” would be require a large number of states in the definition. A more appropriate definition should be reconsidered later and leave their implementation on the applications.
+In the case of restrictions of parameter values it is possible to define limitation using regular expressions, which have sufficient expression power to express simple conditions, such as = < > and various finite enumerations. Expression of the condition “lesser than” would be require a large number of states in the definition. A more appropriate definition should be reconsidered later and leave their implementation on the applications.
 
 ## Transformation Function
 

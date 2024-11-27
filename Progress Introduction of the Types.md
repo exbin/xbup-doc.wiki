@@ -147,7 +147,7 @@ Alternatively, you can use the value of UBBitField, which gives array of bits fo
 
 Target here is to enable the implementation of the fractional values. These values are determined by calculation and therefore should not be included as the basic types.
 
-UBFraction type is used for the implementation of the fraction in the interval &amp;lt;0,1&amp;gt; with non-negative integer values and without division by zero. From the perspective of the respective real values have a repeating values. Values are stored following sequence:
+UBFraction type is used for the implementation of the fraction in the interval <0,1> with non-negative integer values and without division by zero. From the perspective of the respective real values have a repeating values. Values are stored following sequence:
 
 1/1, 1/2, 2/2, 1/3, 2/3, 3/3, 1/4, 2/4, 3/4, 4/4, ...  
 Sequence\[n=1..\]\[m=1..n\](m/n)  
@@ -197,7 +197,7 @@ It is a reference to the other blocks of the same type but with a different vers
 
 #### List
 
-List <strong>UBList</strong> is the structure defining the final list of attributes:
+List **UBList** is the structure defining the final list of attributes:
 
 UBNatural - ItemsCount  
 UBNumber - Value 1  
@@ -270,13 +270,13 @@ In addition, the design of the block allows other exceptions:
 
 The block definition allows to define the attributes and parameters. This makes it possible to partially address the duality between the attributes and subblocks, which is defined under one definition of a list of attributes and at the same time as a block that uses these attributes.
 
-The definition of a type system are stored in the [catalog of types](Catalog of Types), where it is possible to use your own definitions using the built in basic blocks and later it should be possible to add the definition from any source.
+The definition of a type system are stored in the [catalog of types](Progress-Catalog-of-Specifications), where it is possible to use your own definitions using the built in basic blocks and later it should be possible to add the definition from any source.
 
 The following chart shows the ER diagram of the type definition in the catalog of types, including the tree hierarchy of categories of the definitions:
 
 ![Type definition's ER diagram](images/concept/diagram4.png)
 
-Diagram source file <a href="/old/dokuwiki/lib/exe/fetch.php?media=en:doc:devel:progress:images:diagram4.dia" class="media mediafile mf_dia" title="en:doc:devel:progress:images:diagram4.dia (2.5 KB)">diagram4.dia</a>
+Diagram source file [diagram4.dia](images/concept/diagram4.dia)
 
 As other alternatives, it should be considered to define the two separate lists and express the connection other way. …
 
@@ -287,14 +287,14 @@ So, there are special block for which we need to distinguish what type of block 
 Probably for the document specification, it is necessary that there will be fixed blocks, which would allow at least to define the meaning of other blocks in the document. For these blocks there is reserved range of value with BlockGroup = 0 and the full support of these blocks is required for all applications that support level 1 and higher levels of the XBUP protocol.
 
 On the layout of the basic blocks there are set similar requirements as to the structure:
-* **Stream type recognition</strong> - It should be possible to detect primary contents of the file reading the head of the file. Already from the first block, it should be possible to determine type of data as basic content of the document.
-* **Identification of the type of subtree</strong> - Even for the file for which the type is not recognized from header, it should be possible to identify some type of subtrees which store independent and separable mostly ancillary data.
-* **Extensibility</strong> - And on this part there is the requirement for extensibility. The mere possibility of extension of the block groups is not enough and it should be possible to add other types of blocks in the deeper levels of the tree.
-* **Availability of the document definition</strong> - Specification of the document should be attached as part of the document, or on publicly available sources, which currently means available on the Internet.
+* **Stream type recognition** - It should be possible to detect primary contents of the file reading the head of the file. Already from the first block, it should be possible to determine type of data as basic content of the document.
+* **Identification of the type of subtree** - Even for the file for which the type is not recognized from header, it should be possible to identify some type of subtrees which store independent and separable mostly ancillary data.
+* **Extensibility** - And on this part there is the requirement for extensibility. The mere possibility of extension of the block groups is not enough and it should be possible to add other types of blocks in the deeper levels of the tree.
+* **Availability of the document definition** - Specification of the document should be attached as part of the document, or on publicly available sources, which currently means available on the Internet.
 
 In addition, it is necessary to introduce declaration of list for both the attribute list and a list of parameters. There is a need to consider the following aspects:
-* **Infinite list of parameters</strong> - It is appropriate to allow the definition of an infinite list of parameters for the processing of endless streams of blocks. The endless list of attributes and blocks would be difficult to guarantee an equal number of both, an endless list of attributes in general. However, it would be necessary to define the termination of such a list, normally the end of the block. This would, however, disallow any additional attributes and parameters of the block. Alternatively, special termination block could be used, for example, an empty data block. Instead of endless lists it is also possible to use method of linked blocks. Chosen to use the + using end with empty block.
-* **Multidimensional lists</strong> - Allow multidimensional lists, or lists of lists only. Allow infinite multidimensional lists - only the selected multidimensional final lists of single-dimension potentially infinite lists.  
+* **Infinite list of parameters** - It is appropriate to allow the definition of an infinite list of parameters for the processing of endless streams of blocks. The endless list of attributes and blocks would be difficult to guarantee an equal number of both, an endless list of attributes in general. However, it would be necessary to define the termination of such a list, normally the end of the block. This would, however, disallow any additional attributes and parameters of the block. Alternatively, special termination block could be used, for example, an empty data block. Instead of endless lists it is also possible to use method of linked blocks. Chosen to use the + using end with empty block.
+* **Multidimensional lists** - Allow multidimensional lists, or lists of lists only. Allow infinite multidimensional lists - only the selected multidimensional final lists of single-dimension potentially infinite lists.  
 
 ### Basic Blocks
 
@@ -495,7 +495,7 @@ The following text describe the how to deal with the document specifications. Th
 
 Defined specifications should be processed using appropriate method. Although it is possible to store the table for each block, it would be very inefficient. The outline of usable proposed method follows.
 
-#### Active Specification<
+#### Active Specification
 
 Current specification maintains values of the indexes to the catalog for the currently processed element and keeps a list of the existing range of groups up to lower levels. In the case that we want to handle another block of the document, it's possible to travel up in the tree so far as is necessary and delete definition of groups using the table. After that going through the blocks the way to the desired node and process block specifications.
 

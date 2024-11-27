@@ -21,7 +21,7 @@ Another possibility is to use numbers to represent a limited range of data block
 
 UBNatural ValidBytes
 
-There are defined the following types with an adequate number of valid bits: Natural 8, 16, 24, 32, 48, 64.. Natural interval of values of type X then &lt;0 .. (2^X)-1&gt;. To store Natural values you have to use overhead, in this case it is at least 6 bytes. Example:
+There are defined the following types with an adequate number of valid bits: Natural 8, 16, 24, 32, 48, 64.. Natural interval of values of type X then <0 .. (2^X)-1>. To store Natural values you have to use overhead, in this case it is at least 6 bytes. Example:
 
 <table border="1"><tr><td>Data</td><td>Popis</td></tr>
 <tr><td>03</td><td>Attribute Part's Size</td></tr>
@@ -36,13 +36,13 @@ There are defined the following types with an adequate number of valid bits: Nat
 
 *Type: XBUP/Math/Number Integer*
 
-Basic integer is coded the same way as the value above, only if the attribute or binary data block used additional code that pushes the valid interval about half range into negative values, ie for integer X is the interval &lt; -(2 ^ (X- 1)) .. (2 ^ (X-1)) -1 &gt;.
+Basic integer is coded the same way as the value above, only if the attribute or binary data block used additional code that pushes the valid interval about half range into negative values, ie for integer X is the interval < -(2 ^ (X- 1)) .. (2 ^ (X-1)) -1 >.
 
 ### Numeric Ratio
 
 *Type: XBUP/Math/Number Ratio*
 
-This type allows you to store the real numbers in the range &lt;0..1&gt; with binary precision and final binary decimal part (tail after point).
+This type allows you to store the real numbers in the range <0..1> with binary precision and final binary decimal part (tail after point).
 
 ## Compound Numbers
 

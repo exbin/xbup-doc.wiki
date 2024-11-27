@@ -186,13 +186,13 @@ e - end of block (blockEnd)
 
 ![Event occurrence graph](images/concept/graph-1.png)
 
-Graph source file <a href="/old/dokuwiki/lib/exe/fetch.php?media=en:doc:devel:progress:images:graph-1.graphml" class="media mediafile mf_graphml" title="en:doc:devel:progress:images:graph-1.graphml (29.1 KB)">graph-1.graphml</a>
+Graph source file [graph-1.graphml](images/concept/graph-1.graphml)
 
 Alternatively, you can use the following automate transitional system, a regular grammars, whose language is close superset to the previous language:
 
 ![Event occurrence graph](images/concept/graph-2.png)
 
-Graph source file <a href="/old/dokuwiki/lib/exe/fetch.php?media=en:doc:devel:progress:images:graph-2.graphml" class="media mediafile mf_graphml" title="en:doc:devel:progress:images:graph-2.graphml (14 KB)">graph-2.graphml</a>
+Graph source file [graph-2.graphml](images/concept/graph-2.graphml)
 
 #### Finer Grammar
 
@@ -225,7 +225,7 @@ e - end of block (blockEnd)
 
 ![Event occurrence graph](images/concept/graph-4.png)
 
-Graph source file <a href="/old/dokuwiki/lib/exe/fetch.php?media=en:doc:devel:progress:images:graph-4.graphml" class="media mediafile mf_graphml" title="en:doc:devel:progress:images:graph-4.graphml (17.8 KB)">graph-4.graphml</a>
+Graph source file [graph-4.graphml](images/concept/graph-4.graphml)
 
 ### Correct Well-formness
 
@@ -245,4 +245,4 @@ Next levels extends interpretation of blocks introducing their type.
 
 There is further declared the method of the type specification and basic blocks. Further extension would provide the permitted range for attributes, allowed subblocks and order of their sequence, transition and manner of the definition of their meaning. At higher levels it will be possible to validate a document according to the required extension level.
 
-Possible levels are described in separate parts of the documentation [focused on the levels](Levels).
+Possible levels are described in separate parts of the documentation [focused on the levels](Issue-Protocol-Levels).

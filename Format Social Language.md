@@ -102,9 +102,9 @@ Direct application of the text block is a block for the realization of the text 
 
 ## Links
 
-[IANACharset] IANA MIBEnum Character Set Registry, <abbr title="Uniform Resource Locator">URL</abbr>: <a href="ftp://ftp.isi.edu/in-notes/iana/assignments/character-sets" class="urlextern" title="ftp://ftp.isi.edu/in-notes/iana/assignments/character-sets" rel="nofollow">ftp://ftp.isi.edu/in-notes/iana/assignments/character-sets</a>  
-[<abbr title="Request for Comments">RFC</abbr>] Request For Comment, <abbr title="Uniform Resource Locator">URL</abbr>: <a href="http://www.rfc.org" class="urlextern" title="http://www.rfc.org" rel="nofollow">http://www.rfc.org</a>  
-[<abbr title="American Standard Code for Information Interchange">ASCII</abbr>] American Standard for Code Interchange  
-[UTF-8] UCS Transformation Format, URLs: <a href="http://www.faqs.org/rfcs/rfc2279.html" class="urlextern" title="http://www.faqs.org/rfcs/rfc2279.html" rel="nofollow">http://www.faqs.org/rfcs/rfc2279.html</a>  
-[ISO 639.2] Codes for the Representation of Names of Languages, <abbr title="Uniform Resource Locator">URL</abbr>: <a href="http://www.loc.gov/standards/iso639-2/php/English_list.php" class="urlextern" title="http://www.loc.gov/standards/iso639-2/php/English_list.php" rel="nofollow">http://www.loc.gov/standards/iso639-2/php/English_list.php</a>  
-[IANA Root-Zone] Root-Zone Whois Information, <abbr title="Uniform Resource Locator">URL</abbr>: <a href="http://www.iana.org/root-whois/index.html" class="urlextern" title="http://www.iana.org/root-whois/index.html" rel="nofollow">http://www.iana.org/root-whois/index.html</a>  
+**IANACharset** IANA MIBEnum Character Set Registry, <abbr title="Uniform Resource Locator">URL</abbr>: [ftp://ftp.isi.edu/in-notes/iana/assignments/character-sets](ftp://ftp.isi.edu/in-notes/iana/assignments/character-sets)  
+**<abbr title="Request for Comments">RFC</abbr>** Request For Comment, <abbr title="Uniform Resource Locator">URL</abbr>: [https://www.rfc.org](https://www.rfc.org)  
+**<abbr title="American Standard Code for Information Interchange">ASCII</abbr>** American Standard for Code Interchange  
+**UTF-8** UCS Transformation Format, URLs: [https://www.faqs.org/rfcs/rfc2279.html](https://www.faqs.org/rfcs/rfc2279.html)  
+**ISO 639.2** Codes for the Representation of Names of Languages, <abbr title="Uniform Resource Locator">URL</abbr>: [https://www.loc.gov/standards/iso639-2/php/English_list.php](https://www.loc.gov/standards/iso639-2/php/English_list.php)  
+**IANA Root-Zone** Root-Zone Whois Information, <abbr title="Uniform Resource Locator">URL</abbr>: [https://www.iana.org/root-whois/index.html](https://www.iana.org/root-whois/index.html)  
